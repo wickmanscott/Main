@@ -44,3 +44,8 @@ episode_date,ticker,slot,ref_close,composite,composite_rank
 2026-11-23,RXO,momentum,28.26,0.8238,3
 2026-11-23,BMBL,sleeper,5.97,0.7733,35
 2026-11-23,COST,social,1102.15,0.8188,6
+2026-11-30,HZO,momentum,52.96,0.8983,1
+2026-11-30,CBLL,momentum,30.0,0.8756,2
+2026-11-30,RXO,momentum,29.47,0.8753,3
+2026-11-30,HELE,sleeper,37.71,0.8069,13
+2026-11-30,BB,social,9.05,0.677,372

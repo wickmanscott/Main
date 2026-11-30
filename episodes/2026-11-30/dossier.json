@@ -1,0 +1,476 @@
+{
+ "show": {
+  "title": "The (Stock) Watchlist",
+  "host": "Scott Wickman",
+  "handle": "@scottiewick",
+  "tagline": "5 stocks to add to your watchlist every week. Brief and to the point."
+ },
+ "data_as_of": "2026-11-27",
+ "week_of": "2026-11-30",
+ "title": "Week of November 30th, 2026. $HZO $CBLL $RXO $BB $HELE",
+ "market_pulse": {
+  "SPY": {
+   "close": 728.32,
+   "ret_1w": 0.0174,
+   "ret_1m": -0.057,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "QQQ": {
+   "close": 650.99,
+   "ret_1w": 0.0092,
+   "ret_1m": -0.1028,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "IWM": {
+   "close": 273.79,
+   "ret_1w": 0.0362,
+   "ret_1m": -0.0267,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "breadth": {
+   "universe_size": 2842,
+   "pct_above_50d": 0.49,
+   "pct_stage2_uptrend": 0.382,
+   "pct_within_5pct_of_52w_high": 0.124
+  }
+ },
+ "last_week_scorecard": {
+  "episode_date": "2026-11-23",
+  "benchmark": "SPY",
+  "picks": [
+   {
+    "ticker": "OGN",
+    "slot": "momentum",
+    "ret": -0.0036,
+    "benchmark_ret": 0.0184,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "HZO",
+    "slot": "momentum",
+    "ret": 0.0006,
+    "benchmark_ret": 0.0184,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "RXO",
+    "slot": "momentum",
+    "ret": 0.0377,
+    "benchmark_ret": 0.0184,
+    "beat_benchmark": true
+   },
+   {
+    "ticker": "BMBL",
+    "slot": "sleeper",
+    "ret": 0.0017,
+    "benchmark_ret": 0.0184,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "COST",
+    "slot": "social",
+    "ret": 0.0247,
+    "benchmark_ret": 0.0184,
+    "beat_benchmark": true
+   }
+  ],
+  "avg_ret": 0.0122,
+  "benchmark_ret": 0.0184,
+  "winners": 4,
+  "beat_benchmark": 2,
+  "best": "RXO",
+  "worst": "OGN"
+ },
+ "live_track_record": {
+  "episodes": 9,
+  "picks_scored": 40,
+  "hold_sessions": 5,
+  "hit_rate": 0.4,
+  "beat_benchmark_rate": 0.525,
+  "avg_ret": -0.0281,
+  "avg_excess": -0.0215
+ },
+ "model_backtest": {
+  "as_of": "2026-11-01",
+  "out_of_sample": true,
+  "periods": 156,
+  "hit_rate": 0.5166666666666667,
+  "beat_benchmark_rate": 0.49615384615384617,
+  "avg_excess_vs_benchmark": 0.0023390637727908024
+ },
+ "picks": [
+  {
+   "ticker": "HZO",
+   "ticker_spoken": "H-Z-O",
+   "slot": "momentum",
+   "weeks_on_list": 2,
+   "name": "MarineMax, Inc.",
+   "sector": "Consumer Cyclical",
+   "industry": "Specialty Retail",
+   "market_cap": 1189016960,
+   "business_summary": "MarineMax, Inc. operates as a recreational boat and yacht retailer, marina operator, and superyacht services company in the United States. It operates through two segments, Retail Operations and Product Manufacturing. The company sells new and used recreational boats, including pleasure and fishing boats, mega-yachts, yachts, sport cruisers, motor yachts, yacht tenders, pontoon boats, ski boats, jet boats, and other recreational boats. It also offers marine parts and accessories comprising marine electronics; dock and anchoring products that include boat fenders, lines, and anchors; boat cover",
+   "reasons": [
+    "Relative strength rating 94 (beating 94% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 0.0% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.898,
+    "composite_rank": 1,
+    "rs_rating": 94.0,
+    "sleeper": 0.832,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.003,
+    "ret_1m": 0.009,
+    "ret_3m": 0.015,
+    "ret_6m": 0.538
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 70.5,
+    "volume_vs_50d_avg": 1.26,
+    "up_down_volume_ratio": 1.91,
+    "pct_below_52w_high": 0.0,
+    "rs_line_at_high": false,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 52.96,
+    "pivot_20d_high": 52.97,
+    "above_pivot": false,
+    "sma20": 52.8,
+    "sma50": 52.56,
+    "high_52w": 52.97,
+    "support_10d_low": 52.78,
+    "invalidation": 52.8,
+    "avg_daily_range_pct": 0.001
+   },
+   "social": null,
+   "next_earnings": "2027-01-28",
+   "news": [
+    {
+     "title": "SharkNinja To Join S&P 500 Index",
+     "publisher": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/sharkninja-stock-to-join-sp-500-index/?src=A00220&yptr=yahoo",
+     "published": "2026-11-24T12:50:47Z",
+     "summary": "SharkNinja is set to join the S&P 500 before the open on Dec. 2. Paycom Software will replace SharkNinja in the S&P MidCap 400."
+    }
+   ],
+   "risk_flags": [
+    "Small cap (about $1,189 million): moves fast both directions"
+   ]
+  },
+  {
+   "ticker": "CBLL",
+   "ticker_spoken": "C-B-L-L",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "CeriBell, Inc.",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "market_cap": 1165050240,
+   "business_summary": "CeriBell, Inc. operates as a medical technology company in the United States. It develops the Ceribell System, a novel and point-of-care EEG platform specifically designed to address the unmet needs of patients in the acute care setting. The company also offers disposable, flexible headbands, and headcaps; and a pocket-sized, rechargeable battery-operated recorder used to capture and wirelessly transmit EEG signals; and Clarity, an AI-powered seizure detection algorithm. In addition, it operates an EEG portal, which enables real-time remote access to a patient's EEG data. The company was forme",
+   "reasons": [
+    "Relative strength rating 94 (beating 94% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 0.3% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.876,
+    "composite_rank": 2,
+    "rs_rating": 94.0,
+    "sleeper": 0.912,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.165,
+    "ret_1m": 0.102,
+    "ret_3m": 0.264,
+    "ret_6m": 0.626
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 64.7,
+    "volume_vs_50d_avg": 1.18,
+    "up_down_volume_ratio": 1.42,
+    "pct_below_52w_high": 0.003,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 30.0,
+    "pivot_20d_high": 30.0,
+    "above_pivot": false,
+    "sma20": 27.35,
+    "sma50": 26.13,
+    "high_52w": 30.08,
+    "support_10d_low": 25.2,
+    "invalidation": 27.14,
+    "avg_daily_range_pct": 0.038
+   },
+   "social": null,
+   "next_earnings": "2027-02-23",
+   "news": [
+    {
+     "title": "Raised Guidance Might Change The Case For CeriBell Stock (CBLL)",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/raised-guidance-might-change-case-071228020.html",
+     "published": "2026-11-24T07:12:28Z",
+     "summary": "CeriBell recently issued full year 2026 revenue guidance of US$115 million to US$117 million and detailed record usage per account, alongside the rollout of its Omni hardware platform and a fee free delirium monitoring software update for hospitals. The decision to ship delirium monitoring as a free"
+    },
+    {
+     "title": "CeriBell: 3 Key Takeaways for Long-Term Investors",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/22/ceribell-3-key-takeaways-for-long-term-investors/",
+     "published": "2026-11-22T22:50:02Z",
+     "summary": "Its delirium monitoring push adds no extra subscription fee, so growth depends on hospitals actually using more single-use headbands."
+    }
+   ],
+   "risk_flags": [
+    "Small cap (about $1,165 million): moves fast both directions"
+   ]
+  },
+  {
+   "ticker": "RXO",
+   "ticker_spoken": "R-X-O",
+   "slot": "momentum",
+   "weeks_on_list": 2,
+   "name": "RXO, Inc.",
+   "sector": "Industrials",
+   "industry": "Trucking",
+   "market_cap": 4861107712,
+   "business_summary": "RXO, Inc. engages in truck brokerage business in the United States, Canada, Mexico, Asia, and Europe. It offers truckload freight brokering services. The company also provides asset-light managed transportation and last mile services, as well as freight forwarding services, including facilitation of ocean and air transportation, customs brokerage, and additional domestic services including middle mile. RXO, Inc. was incorporated in 2022 and is headquartered in Charlotte, North Carolina.",
+   "reasons": [
+    "Relative strength rating 96 (beating 96% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 1.4% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.875,
+    "composite_rank": 3,
+    "rs_rating": 96.0,
+    "sleeper": 0.907,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.03,
+    "ret_1m": 0.068,
+    "ret_3m": 0.345,
+    "ret_6m": 0.152
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 68.3,
+    "volume_vs_50d_avg": 1.01,
+    "up_down_volume_ratio": 1.56,
+    "pct_below_52w_high": 0.014,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 29.47,
+    "pivot_20d_high": 29.39,
+    "above_pivot": true,
+    "sma20": 28.35,
+    "sma50": 26.72,
+    "high_52w": 29.9,
+    "support_10d_low": 28.19,
+    "invalidation": 28.36,
+    "avg_daily_range_pct": 0.015
+   },
+   "social": null,
+   "next_earnings": "2027-02-05",
+   "news": [
+    {
+     "title": "What Are Uber Stock Bulls Not Worried About?",
+     "publisher": "Trefis",
+     "url": "https://www.trefis.com/stock/uber/articles/627578/what-are-uber-stock-bulls-not-worried-about-2/2026-11-23",
+     "published": "2026-11-23T13:42:49Z",
+     "summary": "For questions about this article or underlying research, email help@trefis.com."
+    },
+    {
+     "title": "When Should You Buy Uber Stock?",
+     "publisher": "Trefis",
+     "url": "https://www.trefis.com/stock/uber/articles/627297/when-should-you-buy-uber-stock/2026-11-20",
+     "published": "2026-11-20T17:07:46Z",
+     "summary": "Today\u2019s big story: Will 2027 Be A 2022 Repeat For Stocks."
+    }
+   ],
+   "risk_flags": [
+    "High short interest (16% of float): squeezes cut both ways"
+   ]
+  },
+  {
+   "ticker": "BB",
+   "ticker_spoken": "B-B",
+   "slot": "social",
+   "weeks_on_list": 1,
+   "name": "BlackBerry Limited",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "market_cap": 5312642048,
+   "business_summary": "BlackBerry Limited provides intelligent software and services to enterprises and governments worldwide. The company operates through three segments: Secure Communications, QNX, and Licensing. The company offers BlackBerry Dynamics, a development platform and secure container for mobile applications; BlackBerry Workspaces a secure Enterprise File Sync and Share (EFSS) solution; BlackBerry Messenger (BBM) Enterprise, an enterprise-grade secure instant messaging solution for messaging, voice, and video; BlackBerry SecuSUITE, a multi-OS voice and text messaging solution; BlackBerry AtHoc, a secure",
+   "reasons": [
+    "Trending on StockTwits",
+    "Reddit buzz: 2 mentions in 24h (+20% vs the prior day)",
+    "Relative strength rating 96 (beating 96% of the market)",
+    "Passes 7/8 stage-2 uptrend checks",
+    "+135% over the past year, excluding the last month"
+   ],
+   "scores": {
+    "composite": 0.677,
+    "composite_rank": 372,
+    "rs_rating": 96.0,
+    "sleeper": null,
+    "social": 0.97
+   },
+   "performance": {
+    "ret_1w": 0.088,
+    "ret_1m": -0.037,
+    "ret_3m": 0.109,
+    "ret_6m": 0.006
+   },
+   "technicals": {
+    "trend_checks_passed": 7,
+    "rsi": 54.5,
+    "volume_vs_50d_avg": 0.65,
+    "up_down_volume_ratio": 1.35,
+    "pct_below_52w_high": 0.334,
+    "rs_line_at_high": false,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 9.05,
+    "pivot_20d_high": 9.86,
+    "above_pivot": false,
+    "sma20": 8.61,
+    "sma50": 8.72,
+    "high_52w": 13.59,
+    "support_10d_low": 7.71,
+    "invalidation": 8.72,
+    "avg_daily_range_pct": 0.066
+   },
+   "social": {
+    "reddit_mentions_24h": 2.0,
+    "reddit_mentions_prior_24h": 1.0,
+    "mention_change": 0.2,
+    "reddit_rank": 79.0,
+    "stocktwits_trending": true
+   },
+   "next_earnings": "2026-12-17",
+   "news": [
+    {
+     "title": "BlackBerry (TSX:BB) Rebounds Before Earnings, Is The Stock Fully Priced?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-tsx-bb-rebounds-earnings-161012685.html",
+     "published": "2026-11-26T16:10:12Z",
+     "summary": "BlackBerry stock reacts to tech rebound and upcoming earnings BlackBerry (TSX:BB) moved back into the spotlight after an 8.38% jump on a broader technology rally sparked by Nvidia's CEO reinstatement, with traders now watching the December 17, 2026 earnings announcement. At a CA$12.07 share price, B"
+    },
+    {
+     "title": "BlackBerry (TSX:BB) Stock Looks Cheap Despite Its 136% Three Year Run",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-tsx-bb-stock-looks-141126983.html",
+     "published": "2026-11-26T14:11:26Z",
+     "summary": "BlackBerry has put in a powerful three year run, yet the key issue for anyone looking at the stock today is whether that share price now lines up with the cash the business is expected to generate. Recent headlines around its embedded software arm have added a fresh wrinkle to that valuation puzzle."
+    },
+    {
+     "title": "BlackBerry (BB) Increases Despite Market Slip: Here's What You Need to Know",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-bb-increases-despite-market-214502966.html",
+     "published": "2026-11-25T21:45:02Z",
+     "summary": "In the most recent trading session, BlackBerry (BB) closed at $8.5, indicating a +1.07% shift from the previous trading day."
+    },
+    {
+     "title": "BlackBerry's QNX Targets New Growth Avenues in Physical AI & Robotics",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/technology/ai/articles/blackberrys-qnx-targets-growth-avenues-125700391.html",
+     "published": "2026-11-25T12:57:00Z",
+     "summary": "BB is set to showcase QNX's Physical AI, advanced robotics and next-generation automotive software at CES 2027, highlighting new growth opportunities."
+    },
+    {
+     "title": "BlackBerry Sees QNX Growth in Smarter Cars as Royalty Backlog Climbs $250 Million",
+     "publisher": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/event-blackberry-sees-qnx-growth-in-smarter-cars-as-royalty-backlog-climbs-250-million-2026-11-24/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "published": "2026-11-24T22:12:20Z",
+     "summary": "BlackBerry (NYSE:BB) is looking to rising software content in vehicles and an expansion into industrial automation to sustain growth in its QNX business, while its Secure Communications division has returned to modest growth and profitability, company executives said. Chief Financial Officer Tim Fo"
+    }
+   ],
+   "risk_flags": [
+    "Earnings on 2026-12-17: expect a big move either way",
+    "Low-priced stock: bigger percentage swings",
+    "Volatile: average daily range about 7%",
+    "Heavy social hype: crowded trades can reverse hard"
+   ]
+  },
+  {
+   "ticker": "HELE",
+   "ticker_spoken": "H-E-L-E",
+   "slot": "sleeper",
+   "weeks_on_list": 1,
+   "name": "Helen of Troy Limited",
+   "sector": "Consumer Defensive",
+   "industry": "Household & Personal Products",
+   "market_cap": 882060864,
+   "business_summary": "Helen of Troy Limited operates as a consumer products company in the United States, Canada, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. The Home & Outdoor segment offers food storage containers, kitchen utensils for cooking and preparing salads, fruits, vegetables and meats, graters, slicers and choppers, baking essentials, kitchen organization, bath, cleaning, infant and toddler products, and coffee preparation tools and electronics. This segment also provides insulated beverageware, including bottles, travel tumblers, drinkware and mugs, food and lunch containers, i",
+   "reasons": [
+    "Strong setup with low attention: lighter trading volume and little social chatter",
+    "Relative strength rating 96 (beating 96% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 3.4% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.807,
+    "composite_rank": 13,
+    "rs_rating": 96.0,
+    "sleeper": 0.92,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.075,
+    "ret_1m": 0.287,
+    "ret_3m": 0.318,
+    "ret_6m": 0.389
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 65.4,
+    "volume_vs_50d_avg": 0.67,
+    "up_down_volume_ratio": 1.39,
+    "pct_below_52w_high": 0.034,
+    "rs_line_at_high": true,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 37.71,
+    "pivot_20d_high": 39.03,
+    "above_pivot": false,
+    "sma20": 35.77,
+    "sma50": 31.17,
+    "high_52w": 39.03,
+    "support_10d_low": 34.06,
+    "invalidation": 34.32,
+    "avg_daily_range_pct": 0.036
+   },
+   "social": null,
+   "next_earnings": "2027-01-07",
+   "news": [
+    {
+     "title": "Spectrum Brands: 3 Key Takeaways for Long-Term Investors",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/26/spectrum-brands-3-key-takeaways-for-long-term-investors/",
+     "published": "2026-11-27T00:00:51Z",
+     "summary": "Spectrum's push to fix its ERP stack across every global unit now runs on one platform, a rare clean-up step that most rivals in this sector have not finished."
+    }
+   ],
+   "risk_flags": [
+    "Small cap (about $882 million): moves fast both directions"
+   ]
+  }
+ ],
+ "disclaimer": "I'm not a financial advisor and this isn't financial advice. Always do your own DD before putting money into any stock."
+}
