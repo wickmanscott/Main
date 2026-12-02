@@ -1,243 +1,243 @@
 {
- "generated": "2026-11-01",
+ "generated": "2026-12-02",
  "results": {
   "5": {
    "horizon_days": 5,
    "periods": 260,
-   "start": "2021-11-05",
-   "end": "2026-10-23",
+   "start": "2021-12-03",
+   "end": "2026-11-20",
    "picks": 1300,
-   "hit_rate": 0.5138461538461538,
-   "beat_benchmark_rate": 0.4876923076923077,
-   "avg_pick_return": 0.004015878823075703,
-   "median_pick_return": 0.0013224117715392456,
-   "avg_excess_vs_benchmark": 0.0015812815661879268,
-   "avg_excess_vs_universe": 0.0012258755699230235,
-   "mean_ic": 0.006057571973068222,
-   "ic_tstat": 0.5609641553134079,
-   "ic_positive_rate": 0.5269230769230769,
-   "top_minus_bottom_quintile": -0.0006209176662869126,
+   "hit_rate": 0.5176923076923077,
+   "beat_benchmark_rate": 0.4869230769230769,
+   "avg_pick_return": 0.004027232682902001,
+   "median_pick_return": 0.0017120742206855341,
+   "avg_excess_vs_benchmark": 0.0017545765335688203,
+   "avg_excess_vs_universe": 0.0010015711087634689,
+   "mean_ic": 0.0051770916180700855,
+   "ic_tstat": 0.47922676545249904,
+   "ic_positive_rate": 0.5115384615384615,
+   "top_minus_bottom_quintile": -0.0006783301702783665,
    "best_pick": {
     "date": "2026-03-27",
     "ticker": "ORKA",
     "ret": 0.26488817599726977
    },
    "worst_pick": {
-    "date": "2025-02-14",
-    "ticker": "PRAX",
-    "ret": -0.26614650824509134
+    "date": "2025-04-25",
+    "ticker": "WGS",
+    "ret": -0.39744488979877546
    },
    "by_slot": {
     "momentum": {
      "picks": 1040,
-     "hit_rate": 0.5134615384615384,
-     "avg_excess_vs_benchmark": 0.001959192373407834
+     "hit_rate": 0.5173076923076924,
+     "avg_excess_vs_benchmark": 0.0014687998644817846
     },
     "sleeper": {
      "picks": 260,
-     "hit_rate": 0.5153846153846153,
-     "avg_excess_vs_benchmark": 6.96383373083006e-05
+     "hit_rate": 0.5192307692307693,
+     "avg_excess_vs_benchmark": 0.002897683209916962
     }
    },
    "equity": {
-    "strategy_total_return": 1.438314416308347,
-    "benchmark_total_return": 0.7695217798692804,
-    "strategy_cagr": 0.18860034171204632,
-    "benchmark_cagr": 0.11698133323787707,
-    "strategy_sharpe": 0.8342575358202317,
-    "benchmark_sharpe": 0.7911694518476129,
-    "strategy_max_drawdown": -0.28517348297390255,
-    "benchmark_max_drawdown": -0.16892387799425057
+    "strategy_total_return": 1.4111462543437767,
+    "benchmark_total_return": 0.6902608564672088,
+    "strategy_cagr": 0.18602151097690167,
+    "benchmark_cagr": 0.10710281389614051,
+    "strategy_sharpe": 0.7989992879661743,
+    "benchmark_sharpe": 0.7177302453769163,
+    "strategy_max_drawdown": -0.33375788846681553,
+    "benchmark_max_drawdown": -0.16892414539844658
    }
   },
   "10": {
    "horizon_days": 10,
    "periods": 259,
-   "start": "2021-11-05",
-   "end": "2026-10-16",
+   "start": "2021-12-03",
+   "end": "2026-11-13",
    "picks": 1295,
-   "hit_rate": 0.5644787644787644,
-   "beat_benchmark_rate": 0.522007722007722,
-   "avg_pick_return": 0.010097195792161982,
-   "median_pick_return": 0.008442490736623287,
-   "avg_excess_vs_benchmark": 0.005260730022944562,
-   "avg_excess_vs_universe": 0.004434383559669817,
-   "mean_ic": 0.006645687963386556,
-   "ic_tstat": 0.6485375954463138,
-   "ic_positive_rate": 0.5482625482625483,
-   "top_minus_bottom_quintile": -0.0003886748102108829,
+   "hit_rate": 0.5505791505791506,
+   "beat_benchmark_rate": 0.5127413127413127,
+   "avg_pick_return": 0.009478096430193513,
+   "median_pick_return": 0.00726867393505526,
+   "avg_excess_vs_benchmark": 0.005077899825528536,
+   "avg_excess_vs_universe": 0.003560441545892403,
+   "mean_ic": 0.005421989133197168,
+   "ic_tstat": 0.527356102155943,
+   "ic_positive_rate": 0.5366795366795367,
+   "top_minus_bottom_quintile": -0.000727259186487533,
    "best_pick": {
     "date": "2026-04-24",
     "ticker": "FLEX",
     "ret": 0.5434866209184813
    },
    "worst_pick": {
-    "date": "2025-02-14",
-    "ticker": "PRAX",
-    "ret": -0.6314252072240399
+    "date": "2025-04-25",
+    "ticker": "WGS",
+    "ret": -0.47007263027470336
    },
    "by_slot": {
     "momentum": {
      "picks": 1036,
-     "hit_rate": 0.5656370656370656,
-     "avg_excess_vs_benchmark": 0.004892085755857178
+     "hit_rate": 0.553088803088803,
+     "avg_excess_vs_benchmark": 0.004209743918625151
     },
     "sleeper": {
      "picks": 259,
-     "hit_rate": 0.5598455598455598,
-     "avg_excess_vs_benchmark": 0.006735307091294095
+     "hit_rate": 0.5405405405405406,
+     "avg_excess_vs_benchmark": 0.008550523453142077
     }
    }
   },
   "21": {
    "horizon_days": 21,
-   "periods": 256,
-   "start": "2021-11-05",
-   "end": "2026-09-25",
-   "picks": 1280,
-   "hit_rate": 0.56015625,
-   "beat_benchmark_rate": 0.4984375,
-   "avg_pick_return": 0.022218129276165642,
-   "median_pick_return": 0.01248069518021433,
-   "avg_excess_vs_benchmark": 0.010945629069358987,
-   "avg_excess_vs_universe": 0.00997429846075304,
-   "mean_ic": 0.014133977248747123,
-   "ic_tstat": 1.4445485638325612,
-   "ic_positive_rate": 0.56640625,
-   "top_minus_bottom_quintile": 0.0013618832292337565,
+   "periods": 257,
+   "start": "2021-12-03",
+   "end": "2026-10-30",
+   "picks": 1285,
+   "hit_rate": 0.5680933852140078,
+   "beat_benchmark_rate": 0.5066147859922179,
+   "avg_pick_return": 0.02331360383071029,
+   "median_pick_return": 0.015317990064675047,
+   "avg_excess_vs_benchmark": 0.012765621356030482,
+   "avg_excess_vs_universe": 0.010407761162057902,
+   "mean_ic": 0.011206676379454421,
+   "ic_tstat": 1.1328358350269228,
+   "ic_positive_rate": 0.5447470817120622,
+   "top_minus_bottom_quintile": -0.00018702145946469407,
    "best_pick": {
     "date": "2026-04-10",
     "ticker": "FLEX",
     "ret": 0.9088210778398126
    },
    "worst_pick": {
-    "date": "2025-02-14",
+    "date": "2025-02-07",
     "ticker": "PRAX",
-    "ret": -0.5954040516640619
+    "ret": -0.5773380453620158
    },
    "by_slot": {
     "momentum": {
-     "picks": 1024,
-     "hit_rate": 0.55859375,
-     "avg_excess_vs_benchmark": 0.009782336730975325
+     "picks": 1028,
+     "hit_rate": 0.5622568093385214,
+     "avg_excess_vs_benchmark": 0.010785919783179849
     },
     "sleeper": {
-     "picks": 256,
-     "hit_rate": 0.56640625,
-     "avg_excess_vs_benchmark": 0.015598798422893625
+     "picks": 257,
+     "hit_rate": 0.5914396887159533,
+     "avg_excess_vs_benchmark": 0.020684427647433015
     }
    }
   }
  },
  "walk_forward": {
   "weights": {
-   "rs": 0.087,
-   "mom_12_1": 0.1175,
-   "prox_52w_high": 0.0846,
-   "accel": 0.0994,
-   "ud_volume": 0.1029,
-   "rel_volume": 0.1639,
-   "tightness": 0.0563,
-   "trend_template": 0.1437,
-   "rsi_sweet": 0.0507,
-   "breakout": 0.0941
+   "rs": 0.1288,
+   "mom_12_1": 0.0681,
+   "prox_52w_high": 0.0761,
+   "accel": 0.1178,
+   "ud_volume": 0.0887,
+   "rel_volume": 0.1907,
+   "tightness": 0.0493,
+   "trend_template": 0.0863,
+   "rsi_sweet": 0.1372,
+   "breakout": 0.057
   },
   "oos_tuned": {
    "horizon_days": 5,
    "periods": 156,
-   "start": "2023-11-03",
-   "end": "2026-10-23",
+   "start": "2023-12-01",
+   "end": "2026-11-20",
    "picks": 780,
-   "hit_rate": 0.5166666666666667,
-   "beat_benchmark_rate": 0.49615384615384617,
-   "avg_pick_return": 0.005786620140869756,
-   "median_pick_return": 0.001967324012711048,
-   "avg_excess_vs_benchmark": 0.0023390637727908024,
-   "avg_excess_vs_universe": 0.0017001813276095856,
-   "mean_ic": 0.0019323457477198186,
-   "ic_tstat": 0.1710881280843065,
-   "ic_positive_rate": 0.5,
-   "top_minus_bottom_quintile": -0.0001942219542700716,
+   "hit_rate": 0.5,
+   "beat_benchmark_rate": 0.4666666666666667,
+   "avg_pick_return": 0.003791819557632966,
+   "median_pick_return": 2.9293292572738286e-06,
+   "avg_excess_vs_benchmark": 0.0012399456525833408,
+   "avg_excess_vs_universe": 0.0004402503511302167,
+   "mean_ic": 0.004764150646804492,
+   "ic_tstat": 0.44682271979449556,
+   "ic_positive_rate": 0.5192307692307693,
+   "top_minus_bottom_quintile": 0.000581989311101507,
    "best_pick": {
-    "date": "2026-05-15",
-    "ticker": "NVTS",
-    "ret": 0.3506636240753237
+    "date": "2026-04-24",
+    "ticker": "SIMO",
+    "ret": 0.5090123354169925
    },
    "worst_pick": {
-    "date": "2026-05-01",
-    "ticker": "PRIM",
-    "ret": -0.4233348991170258
+    "date": "2025-01-03",
+    "ticker": "SOUN",
+    "ret": -0.38435742519138627
    },
    "by_slot": {
     "momentum": {
      "picks": 624,
-     "hit_rate": 0.5160256410256411,
-     "avg_excess_vs_benchmark": 0.0020380283049646866
+     "hit_rate": 0.4983974358974359,
+     "avg_excess_vs_benchmark": 0.0010613192201609863
     },
     "sleeper": {
      "picks": 156,
-     "hit_rate": 0.5192307692307693,
-     "avg_excess_vs_benchmark": 0.003543205644095265
+     "hit_rate": 0.5064102564102564,
+     "avg_excess_vs_benchmark": 0.001954451382272756
     }
    },
    "equity": {
-    "strategy_total_return": 1.1039771158630867,
-    "benchmark_total_return": 0.658215174985439,
-    "strategy_cagr": 0.271648537532299,
-    "benchmark_cagr": 0.17749996090461706,
-    "strategy_sharpe": 0.9120747580231905,
-    "benchmark_sharpe": 1.2174252911697674,
-    "strategy_max_drawdown": -0.3138917899326297,
-    "benchmark_max_drawdown": -0.16892387799425035
+    "strategy_total_return": 0.5346457598821777,
+    "benchmark_total_return": 0.4367992941747785,
+    "strategy_cagr": 0.14840464058039982,
+    "benchmark_cagr": 0.12421933330328105,
+    "strategy_sharpe": 0.586739901242648,
+    "benchmark_sharpe": 0.8507495793108841,
+    "strategy_max_drawdown": -0.4166744799997033,
+    "benchmark_max_drawdown": -0.16892414539844658
    }
   },
   "oos_default": {
    "horizon_days": 5,
    "periods": 156,
-   "start": "2023-11-03",
-   "end": "2026-10-23",
+   "start": "2023-12-01",
+   "end": "2026-11-20",
    "picks": 780,
-   "hit_rate": 0.5525641025641026,
-   "beat_benchmark_rate": 0.5025641025641026,
-   "avg_pick_return": 0.008254083668876441,
-   "median_pick_return": 0.004268513228758764,
-   "avg_excess_vs_benchmark": 0.004806527300797487,
-   "avg_excess_vs_universe": 0.0041676448556162695,
-   "mean_ic": 0.009428249253992323,
-   "ic_tstat": 0.7543975799136716,
-   "ic_positive_rate": 0.5128205128205128,
-   "top_minus_bottom_quintile": -3.808164767345653e-05,
+   "hit_rate": 0.5487179487179488,
+   "beat_benchmark_rate": 0.49615384615384617,
+   "avg_pick_return": 0.007273190565837134,
+   "median_pick_return": 0.003933588655084531,
+   "avg_excess_vs_benchmark": 0.004721316660787508,
+   "avg_excess_vs_universe": 0.0039216213593343836,
+   "mean_ic": 0.011503553522928698,
+   "ic_tstat": 0.9411071243133186,
+   "ic_positive_rate": 0.4935897435897436,
+   "top_minus_bottom_quintile": 0.0003327151379008442,
    "best_pick": {
     "date": "2026-03-27",
     "ticker": "ORKA",
     "ret": 0.26488817599726977
    },
    "worst_pick": {
-    "date": "2025-02-14",
-    "ticker": "PRAX",
-    "ret": -0.26614650824509134
+    "date": "2025-04-25",
+    "ticker": "WGS",
+    "ret": -0.39744488979877546
    },
    "by_slot": {
     "momentum": {
      "picks": 624,
-     "hit_rate": 0.5512820512820513,
-     "avg_excess_vs_benchmark": 0.0047478006775798385
+     "hit_rate": 0.5496794871794872,
+     "avg_excess_vs_benchmark": 0.004570074293321152
     },
     "sleeper": {
      "picks": 156,
-     "hit_rate": 0.5576923076923077,
-     "avg_excess_vs_benchmark": 0.005041433793668085
+     "hit_rate": 0.5448717948717948,
+     "avg_excess_vs_benchmark": 0.00532628613065293
     }
    },
    "equity": {
-    "strategy_total_return": 2.288569655561803,
-    "benchmark_total_return": 0.658215174985439,
-    "strategy_cagr": 0.46903805210247573,
-    "benchmark_cagr": 0.17749996090461706,
-    "strategy_sharpe": 1.6890254748987454,
-    "benchmark_sharpe": 1.2174252911697674,
-    "strategy_max_drawdown": -0.25321128173294394,
-    "benchmark_max_drawdown": -0.16892387799425035
+    "strategy_total_return": 1.7980137145765624,
+    "benchmark_total_return": 0.4367992941747785,
+    "strategy_cagr": 0.39433417180472996,
+    "benchmark_cagr": 0.12421933330328105,
+    "strategy_sharpe": 1.4160886329646576,
+    "benchmark_sharpe": 0.8507495793108841,
+    "strategy_max_drawdown": -0.23736463046671286,
+    "benchmark_max_drawdown": -0.16892414539844658
    }
   }
  }

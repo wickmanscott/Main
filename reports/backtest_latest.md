@@ -1,4 +1,4 @@
-# Backtest report (2026-11-01)
+# Backtest report (2026-12-02)
 
 Weights: `settings.yaml`. Universe: nasdaqtrader, price >= $2.0, 20-day $ volume >= $5,000,000. Cost 10 bps per pick.
 
@@ -6,67 +6,67 @@ Weights: `settings.yaml`. Universe: nasdaqtrader, price >= $2.0, 20-day $ volume
 
 ### 5-day hold
 
-260 weekly periods, 2021-11-05 to 2026-10-23, 1300 picks, 5-day hold.
+260 weekly periods, 2021-12-03 to 2026-11-20, 1300 picks, 5-day hold.
 
 | Metric | Value |
 |---|---|
-| Hit rate (pick went up) | 51.4% |
-| Beat the benchmark | 48.8% |
+| Hit rate (pick went up) | 51.8% |
+| Beat the benchmark | 48.7% |
 | Avg pick return | +0.40% |
-| Median pick return | +0.13% |
-| Avg excess vs benchmark | +0.16% |
-| Avg excess vs universe | +0.12% |
-| Mean rank IC | 0.006 (t = 0.6, positive 52.7% of weeks) |
-| Top minus bottom quintile | -0.06% |
-| Equal-weight picks, total return | +143.83% (benchmark +76.95%) |
-| CAGR | +18.86% (benchmark +11.70%) |
-| Sharpe | 0.83 (benchmark 0.79) |
-| Max drawdown | -28.52% (benchmark -16.89%) |
+| Median pick return | +0.17% |
+| Avg excess vs benchmark | +0.18% |
+| Avg excess vs universe | +0.10% |
+| Mean rank IC | 0.005 (t = 0.5, positive 51.2% of weeks) |
+| Top minus bottom quintile | -0.07% |
+| Equal-weight picks, total return | +141.11% (benchmark +69.03%) |
+| CAGR | +18.60% (benchmark +10.71%) |
+| Sharpe | 0.80 (benchmark 0.72) |
+| Max drawdown | -33.38% (benchmark -16.89%) |
 
 | Slot | Picks | Hit rate | Avg excess |
 |---|---|---|---|
-| momentum | 1040 | 51.3% | +0.20% |
-| sleeper | 260 | 51.5% | +0.01% |
+| momentum | 1040 | 51.7% | +0.15% |
+| sleeper | 260 | 51.9% | +0.29% |
 
 ### 10-day hold
 
-259 weekly periods, 2021-11-05 to 2026-10-16, 1295 picks, 10-day hold.
+259 weekly periods, 2021-12-03 to 2026-11-13, 1295 picks, 10-day hold.
 
 | Metric | Value |
 |---|---|
-| Hit rate (pick went up) | 56.4% |
-| Beat the benchmark | 52.2% |
-| Avg pick return | +1.01% |
-| Median pick return | +0.84% |
-| Avg excess vs benchmark | +0.53% |
-| Avg excess vs universe | +0.44% |
-| Mean rank IC | 0.007 (t = 0.6, positive 54.8% of weeks) |
-| Top minus bottom quintile | -0.04% |
+| Hit rate (pick went up) | 55.1% |
+| Beat the benchmark | 51.3% |
+| Avg pick return | +0.95% |
+| Median pick return | +0.73% |
+| Avg excess vs benchmark | +0.51% |
+| Avg excess vs universe | +0.36% |
+| Mean rank IC | 0.005 (t = 0.5, positive 53.7% of weeks) |
+| Top minus bottom quintile | -0.07% |
 
 | Slot | Picks | Hit rate | Avg excess |
 |---|---|---|---|
-| momentum | 1036 | 56.6% | +0.49% |
-| sleeper | 259 | 56.0% | +0.67% |
+| momentum | 1036 | 55.3% | +0.42% |
+| sleeper | 259 | 54.1% | +0.86% |
 
 ### 21-day hold
 
-256 weekly periods, 2021-11-05 to 2026-09-25, 1280 picks, 21-day hold.
+257 weekly periods, 2021-12-03 to 2026-10-30, 1285 picks, 21-day hold.
 
 | Metric | Value |
 |---|---|
-| Hit rate (pick went up) | 56.0% |
-| Beat the benchmark | 49.8% |
-| Avg pick return | +2.22% |
-| Median pick return | +1.25% |
-| Avg excess vs benchmark | +1.09% |
-| Avg excess vs universe | +1.00% |
-| Mean rank IC | 0.014 (t = 1.4, positive 56.6% of weeks) |
-| Top minus bottom quintile | +0.14% |
+| Hit rate (pick went up) | 56.8% |
+| Beat the benchmark | 50.7% |
+| Avg pick return | +2.33% |
+| Median pick return | +1.53% |
+| Avg excess vs benchmark | +1.28% |
+| Avg excess vs universe | +1.04% |
+| Mean rank IC | 0.011 (t = 1.1, positive 54.5% of weeks) |
+| Top minus bottom quintile | -0.02% |
 
 | Slot | Picks | Hit rate | Avg excess |
 |---|---|---|---|
-| momentum | 1024 | 55.9% | +0.98% |
-| sleeper | 256 | 56.6% | +1.56% |
+| momentum | 1028 | 56.2% | +1.08% |
+| sleeper | 257 | 59.1% | +2.07% |
 
 ## Walk-forward tuning (out of sample)
 
@@ -74,68 +74,68 @@ Each test window uses weights picked only from data before it.
 
 ### Tuned weights, out of sample
 
-156 weekly periods, 2023-11-03 to 2026-10-23, 780 picks, 5-day hold.
+156 weekly periods, 2023-12-01 to 2026-11-20, 780 picks, 5-day hold.
 
 | Metric | Value |
 |---|---|
-| Hit rate (pick went up) | 51.7% |
-| Beat the benchmark | 49.6% |
-| Avg pick return | +0.58% |
-| Median pick return | +0.20% |
-| Avg excess vs benchmark | +0.23% |
-| Avg excess vs universe | +0.17% |
-| Mean rank IC | 0.002 (t = 0.2, positive 50.0% of weeks) |
-| Top minus bottom quintile | -0.02% |
-| Equal-weight picks, total return | +110.40% (benchmark +65.82%) |
-| CAGR | +27.16% (benchmark +17.75%) |
-| Sharpe | 0.91 (benchmark 1.22) |
-| Max drawdown | -31.39% (benchmark -16.89%) |
+| Hit rate (pick went up) | 50.0% |
+| Beat the benchmark | 46.7% |
+| Avg pick return | +0.38% |
+| Median pick return | +0.00% |
+| Avg excess vs benchmark | +0.12% |
+| Avg excess vs universe | +0.04% |
+| Mean rank IC | 0.005 (t = 0.4, positive 51.9% of weeks) |
+| Top minus bottom quintile | +0.06% |
+| Equal-weight picks, total return | +53.46% (benchmark +43.68%) |
+| CAGR | +14.84% (benchmark +12.42%) |
+| Sharpe | 0.59 (benchmark 0.85) |
+| Max drawdown | -41.67% (benchmark -16.89%) |
 
 | Slot | Picks | Hit rate | Avg excess |
 |---|---|---|---|
-| momentum | 624 | 51.6% | +0.20% |
-| sleeper | 156 | 51.9% | +0.35% |
+| momentum | 624 | 49.8% | +0.11% |
+| sleeper | 156 | 50.6% | +0.20% |
 
 ### Default weights, same windows
 
-156 weekly periods, 2023-11-03 to 2026-10-23, 780 picks, 5-day hold.
+156 weekly periods, 2023-12-01 to 2026-11-20, 780 picks, 5-day hold.
 
 | Metric | Value |
 |---|---|
-| Hit rate (pick went up) | 55.3% |
-| Beat the benchmark | 50.3% |
-| Avg pick return | +0.83% |
-| Median pick return | +0.43% |
-| Avg excess vs benchmark | +0.48% |
-| Avg excess vs universe | +0.42% |
-| Mean rank IC | 0.009 (t = 0.8, positive 51.3% of weeks) |
-| Top minus bottom quintile | -0.00% |
-| Equal-weight picks, total return | +228.86% (benchmark +65.82%) |
-| CAGR | +46.90% (benchmark +17.75%) |
-| Sharpe | 1.69 (benchmark 1.22) |
-| Max drawdown | -25.32% (benchmark -16.89%) |
+| Hit rate (pick went up) | 54.9% |
+| Beat the benchmark | 49.6% |
+| Avg pick return | +0.73% |
+| Median pick return | +0.39% |
+| Avg excess vs benchmark | +0.47% |
+| Avg excess vs universe | +0.39% |
+| Mean rank IC | 0.012 (t = 0.9, positive 49.4% of weeks) |
+| Top minus bottom quintile | +0.03% |
+| Equal-weight picks, total return | +179.80% (benchmark +43.68%) |
+| CAGR | +39.43% (benchmark +12.42%) |
+| Sharpe | 1.42 (benchmark 0.85) |
+| Max drawdown | -23.74% (benchmark -16.89%) |
 
 | Slot | Picks | Hit rate | Avg excess |
 |---|---|---|---|
-| momentum | 624 | 55.1% | +0.47% |
-| sleeper | 156 | 55.8% | +0.50% |
+| momentum | 624 | 55.0% | +0.46% |
+| sleeper | 156 | 54.5% | +0.53% |
 
 ### Folds
 
 | train_start | test_start | test_end | train_objective | test_ic_tuned | test_ic_default | test_excess_tuned | test_excess_default |
 |---|---|---|---|---|---|---|---|
-| 2021-11-05 | 2023-11-03 | 2024-04-26 | 0.4799 | -0.0003 | 0.0066 | 0.0105 | 0.0048 |
-| 2022-05-06 | 2024-05-03 | 2024-10-25 | 0.7344 | 0.0080 | 0.0083 | -0.0034 | -0.0053 |
-| 2022-11-04 | 2024-11-01 | 2025-04-25 | 0.5589 | 0.0019 | 0.0041 | -0.0017 | -0.0036 |
-| 2023-05-05 | 2025-05-02 | 2025-10-24 | 1.0254 | 0.0064 | 0.0341 | 0.0043 | 0.0161 |
-| 2023-11-03 | 2025-10-31 | 2026-04-24 | 1.3607 | 0.0197 | 0.0182 | 0.0122 | 0.0156 |
-| 2024-05-03 | 2026-05-01 | 2026-10-23 | 1.7642 | -0.0240 | -0.0148 | 0.0072 | 0.0018 |
+| 2021-12-03 | 2023-12-01 | 2024-05-24 | 0.5329 | 0.0059 | 0.0162 | 0.0082 | 0.0043 |
+| 2022-06-03 | 2024-05-31 | 2024-11-22 | 0.8440 | -0.0087 | 0.0054 | -0.0119 | -0.0055 |
+| 2022-12-02 | 2024-11-29 | 2025-05-23 | 0.8665 | 0.0153 | 0.0210 | -0.0067 | -0.0041 |
+| 2023-06-02 | 2025-05-30 | 2025-11-21 | 0.8058 | 0.0078 | 0.0117 | -0.0017 | 0.0134 |
+| 2023-12-01 | 2025-11-28 | 2026-05-22 | 1.1282 | 0.0123 | 0.0153 | 0.0191 | 0.0120 |
+| 2024-05-31 | 2026-05-29 | 2026-11-20 | 1.3703 | -0.0040 | -0.0007 | 0.0092 | 0.0099 |
 
 ### New weights (average of fold winners)
 
 | rs | mom_12_1 | prox_52w_high | accel | ud_volume | rel_volume | tightness | trend_template | rsi_sweet | breakout |
 |---|---|---|---|---|---|---|---|---|---|
-| 0.087 | 0.117 | 0.085 | 0.099 | 0.103 | 0.164 | 0.056 | 0.144 | 0.051 | 0.094 |
+| 0.129 | 0.068 | 0.076 | 0.118 | 0.089 | 0.191 | 0.049 | 0.086 | 0.137 | 0.057 |
 
 ## Read this before trusting the numbers
 
