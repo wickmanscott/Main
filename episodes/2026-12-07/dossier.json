@@ -1,0 +1,514 @@
+{
+ "show": {
+  "title": "The (Stock) Watchlist",
+  "host": "Scott Wickman",
+  "handle": "@scottiewick",
+  "tagline": "5 stocks to add to your watchlist every week. Brief and to the point."
+ },
+ "data_as_of": "2026-12-04",
+ "week_of": "2026-12-07",
+ "title": "Week of December 7th, 2026. $GEO $LIND $VRNS $SMA $CLDT",
+ "market_pulse": {
+  "SPY": {
+   "close": 728.08,
+   "ret_1w": -0.0003,
+   "ret_1m": -0.0505,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "QQQ": {
+   "close": 654.41,
+   "ret_1w": 0.0053,
+   "ret_1m": -0.0543,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "IWM": {
+   "close": 275.8,
+   "ret_1w": 0.0073,
+   "ret_1m": -0.0289,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "breadth": {
+   "universe_size": 2848,
+   "pct_above_50d": 0.501,
+   "pct_stage2_uptrend": 0.389,
+   "pct_within_5pct_of_52w_high": 0.142
+  }
+ },
+ "last_week_scorecard": {
+  "episode_date": "2026-11-30",
+  "benchmark": "SPY",
+  "picks": [
+   {
+    "ticker": "HZO",
+    "slot": "momentum",
+    "ret": null
+   },
+   {
+    "ticker": "CBLL",
+    "slot": "momentum",
+    "ret": 0.0003,
+    "benchmark_ret": -0.0101,
+    "beat_benchmark": true
+   },
+   {
+    "ticker": "RXO",
+    "slot": "momentum",
+    "ret": 0.0034,
+    "benchmark_ret": -0.0101,
+    "beat_benchmark": true
+   },
+   {
+    "ticker": "HELE",
+    "slot": "sleeper",
+    "ret": -0.0264,
+    "benchmark_ret": -0.0101,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "BB",
+    "slot": "social",
+    "ret": 0.1225,
+    "benchmark_ret": -0.0101,
+    "beat_benchmark": true
+   }
+  ],
+  "avg_ret": 0.0249,
+  "benchmark_ret": -0.0101,
+  "winners": 3,
+  "beat_benchmark": 3,
+  "best": "BB",
+  "worst": "HELE"
+ },
+ "live_track_record": {
+  "episodes": 10,
+  "picks_scored": 44,
+  "hold_sessions": 5,
+  "hit_rate": 0.455,
+  "beat_benchmark_rate": 0.5,
+  "avg_ret": -0.0245,
+  "avg_excess": -0.0215
+ },
+ "model_backtest": {
+  "as_of": "2026-12-02",
+  "out_of_sample": true,
+  "periods": 156,
+  "hit_rate": 0.5,
+  "beat_benchmark_rate": 0.4666666666666667,
+  "avg_excess_vs_benchmark": 0.0012399456525833408
+ },
+ "picks": [
+  {
+   "ticker": "GEO",
+   "ticker_spoken": "G-E-O",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "The GEO Group, Inc.",
+   "sector": "Industrials",
+   "industry": "Security & Protection Services",
+   "market_cap": 4507970560,
+   "business_summary": "The GEO Group, Inc. is a leading diversified government service provider, specializing in design, financing, development, and support services for secure facilities, processing centers, and community reentry centers in the United States, Australia, South Africa, and the United Kingdom. GEO's diversified services include enhanced in-custody rehabilitation and post-release support through the award-winning GEO Continuum of Care, secure transportation, electronic monitoring, community-based programs, and correctional health and mental health care. GEO's worldwide operations include the ownership ",
+   "reasons": [
+    "Trending on StockTwits",
+    "Relative strength rating 94 (beating 94% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 2.0% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.885,
+    "composite_rank": 1,
+    "rs_rating": 94.0,
+    "sleeper": 0.726,
+    "social": 0.6
+   },
+   "performance": {
+    "ret_1w": 0.111,
+    "ret_1m": 0.244,
+    "ret_3m": 0.078,
+    "ret_6m": 0.353
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 65.2,
+    "volume_vs_50d_avg": 1.8,
+    "up_down_volume_ratio": 1.58,
+    "pct_below_52w_high": 0.02,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 34.25,
+    "pivot_20d_high": 34.76,
+    "above_pivot": false,
+    "sma20": 31.63,
+    "sma50": 30.24,
+    "high_52w": 34.96,
+    "support_10d_low": 28.66,
+    "invalidation": 30.54,
+    "avg_daily_range_pct": 0.043
+   },
+   "social": {
+    "stocktwits_trending": true
+   },
+   "next_earnings": "2027-02-11",
+   "news": [
+    {
+     "title": "GEO Group (GEO) Stock Looks Fully Priced After A 3.5x Run",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/geo-group-geo-stock-looks-032058220.html",
+     "published": "2026-12-03T03:20:58Z",
+     "summary": "GEO Group has posted very strong multi year returns, so the obvious question now is whether the current share price around US$33.39 still lines up with the earnings that support it. With fresh headlines around its immigration detention operations, the stock invites a closer look at what buyers today"
+    },
+    {
+     "title": "Are Business Services Stocks Lagging  The Geo Group (GEO) This Year?",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/business-services-stocks-lagging-geo-134004240.html",
+     "published": "2026-12-02T13:40:04Z",
+     "summary": "Here is how Geo Group (GEO) and Ingram Micro (INGM) have performed compared to their sector so far this year."
+    },
+    {
+     "title": "What Makes Geo Group (GEO) a Good Fit for 'Trend Investing'",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/makes-geo-group-geo-good-125501653.html",
+     "published": "2026-12-02T12:55:01Z",
+     "summary": "Geo Group (GEO) could be a solid choice for shorter-term investors looking to capitalize on the recent price trend in fundamentally sound stocks. It is one of the many stocks that passed through our shorter-term trading strategy-based screen."
+    },
+    {
+     "title": "FCN Stock Rises 36.5% in Three Months: Here's What You Should Know",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fcn-stock-rises-36-5-122800279.html",
+     "published": "2026-12-02T12:28:00Z",
+     "summary": "FTI Consulting's shares rise 36.5% in three months, driven by diversified revenue growth, Compass Lexecon's recovery, cost savings and buybacks."
+    },
+    {
+     "title": "Here's Why Investors Should Hold WM Stock in Their Portfolios Now",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-hold-wm-143200346.html",
+     "published": "2026-12-01T14:32:00Z",
+     "summary": "WM's pricing discipline, technology investments and healthcare synergies fuel growth. Its rising costs and elevated debt threaten margin gains."
+    }
+   ],
+   "risk_flags": [
+    "General market risk: momentum names fall hardest when the market turns"
+   ]
+  },
+  {
+   "ticker": "LIND",
+   "ticker_spoken": "L-I-N-D",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "Lindblad Expeditions Holdings, Inc.",
+   "sector": "Consumer Cyclical",
+   "industry": "Travel Services",
+   "market_cap": 2654688768,
+   "business_summary": "Lindblad Expeditions Holdings, Inc. provides marine expedition adventures and travel experience worldwide. It operates through Lindblad and Land Experiences segments. The Lindblad segment provides ship-based expeditions aboard customized, nimble, and intimately-scaled vessels, which offers up-close experiences in the planet's wild and remote places, and capitals of culture; and offers expedition ship which is equipped with state-of-the-art tools for in-depth exploration with infrastructure and ports, such as Antarctica and the Arctic, and places that accessed by a ship comprising Gal\u00e1pagos Isl",
+   "reasons": [
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 0.8% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.87,
+    "composite_rank": 2,
+    "rs_rating": 98.0,
+    "sleeper": null,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.244,
+    "ret_1m": 0.206,
+    "ret_3m": 0.563,
+    "ret_6m": 0.867
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 66.3,
+    "volume_vs_50d_avg": 4.37,
+    "up_down_volume_ratio": 2.05,
+    "pct_below_52w_high": 0.008,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 40.43,
+    "pivot_20d_high": 40.75,
+    "above_pivot": false,
+    "sma20": 35.07,
+    "sma50": 34.74,
+    "high_52w": 40.75,
+    "support_10d_low": 30.01,
+    "invalidation": 35.84,
+    "avg_daily_range_pct": 0.045
+   },
+   "social": null,
+   "next_earnings": "2027-02-25",
+   "news": [
+    {
+     "title": "Company News for Dec 1, 2026",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-1-2026-080400529.html",
+     "published": "2026-12-01T08:04:00Z",
+     "summary": "Companies In The Article Are:LIND,NAT,BE,SPCX and SMMT"
+    },
+    {
+     "title": "Lindblad Expeditions (LIND) Stock May Still Be A Bargain Following Buyout Deal",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-lind-stock-may-042157307.html",
+     "published": "2026-12-01T04:21:57Z",
+     "summary": "Lindblad Expeditions Holdings has had a striking run, with the stock changing hands near the price agreed in its proposed all cash sale to Advance Publications. With the share price now close to the US$41.00 offer, the live question is whether Lindblad's cash flows support where the market has taken"
+    },
+    {
+     "title": "Lindblad (LIND) Is Enjoying an Explosive Rally",
+     "publisher": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-lind-enjoying-explosive-rally-025407118.html",
+     "published": "2026-12-01T02:54:07Z",
+     "summary": "Lindblad Expeditions Holdings Inc. (NASDAQ:LIND) is one of the 10 Stocks Delivering Eye-Popping Gains. Lindblad Expeditions\u2014one of the long-time partners of National Geographic\u2014saw its share price soar to a new all-time high after agreeing to be acquired by a family-owned business for $3.2 billion. "
+    },
+    {
+     "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204614262.html",
+     "published": "2026-11-30T20:46:14Z",
+     "summary": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect"
+    },
+    {
+     "title": "Sector Update: Consumer Stocks Mixed in Afternoon Trading",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-184542536.html",
+     "published": "2026-11-30T18:45:42Z",
+     "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP"
+    }
+   ],
+   "risk_flags": [
+    "Extended: 15% above its 20-day average, pullbacks are common from here"
+   ]
+  },
+  {
+   "ticker": "VRNS",
+   "ticker_spoken": "V-R-N-S",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "Varonis Systems, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "market_cap": 5739562496,
+   "business_summary": "Varonis Systems, Inc. provides software products and services that continuously discover and classify critical data, remediate exposures, and detect advanced threats with AI-powered technology in North America, Europe, APAC, and rest of worlds. The company offers Varonis Data Security Platform, a Software-as-a-Service solution which includes Data security posture management, Data access intelligence, Data discovery & classification, Discovery policy library, least privilege automation, Data activity monitoring, Data detection and response, and User & entity behavior analytics. It also provides",
+   "reasons": [
+    "Relative strength rating 92 (beating 92% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 1.1% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.864,
+    "composite_rank": 3,
+    "rs_rating": 92.0,
+    "sleeper": 0.752,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.004,
+    "ret_1m": 0.02,
+    "ret_3m": 0.08,
+    "ret_6m": 0.523
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 58.8,
+    "volume_vs_50d_avg": 1.41,
+    "up_down_volume_ratio": 1.29,
+    "pct_below_52w_high": 0.011,
+    "rs_line_at_high": false,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 49.78,
+    "pivot_20d_high": 50.03,
+    "above_pivot": false,
+    "sma20": 49.27,
+    "sma50": 48.73,
+    "high_52w": 50.31,
+    "support_10d_low": 49.09,
+    "invalidation": 49.03,
+    "avg_daily_range_pct": 0.006
+   },
+   "social": null,
+   "next_earnings": "2027-02-09",
+   "news": [
+    {
+     "title": "Why Is Varonis (VRNS) Up 0.8% Since Last Earnings Report?",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-varonis-vrns-0-8-153022927.html",
+     "published": "2026-12-03T15:30:22Z",
+     "summary": "Varonis (VRNS) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+    },
+    {
+     "title": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ai-cyberattacks-put-okta-stock-043147156.html",
+     "published": "2026-12-03T04:31:47Z",
+     "summary": "AI driven cyberattacks are turning cybersecurity stocks into a live stress test for corporate resilience. Rising digital risk, tougher regulation, and boardrooms shifting to weekly security briefings create both cost pressure and potential opportunity for investors watching this theme. This article "
+    },
+    {
+     "title": "Palo Alto Networks Surges 20% in 3 Months: Hold or Fold the Stock?",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-surges-20-140100201.html",
+     "published": "2026-12-02T14:01:00Z",
+     "summary": "PANW shares surge 19.6% in three months as AI security demand and platformization fuel growth, but rising costs and premium valuation warrant caution."
+    },
+    {
+     "title": "Cloudflare Surges 21% in 3 Months: Should You Hold or Fold the Stock?",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-surges-21-3-months-124500456.html",
+     "published": "2026-12-01T12:45:00Z",
+     "summary": "NET shares surge 21.3% in three months as AI security demand and enterprise wins fuel growth, but margin pressure and premium valuation warrant caution."
+    }
+   ],
+   "risk_flags": [
+    "General market risk: momentum names fall hardest when the market turns"
+   ]
+  },
+  {
+   "ticker": "SMA",
+   "ticker_spoken": "S-M-A",
+   "slot": "social",
+   "weeks_on_list": 1,
+   "name": "SmartStop Self Storage REIT, Inc.",
+   "sector": "Real Estate",
+   "industry": "REIT - Industrial",
+   "market_cap": 2357295360,
+   "business_summary": "SmartStop Self Storage REIT, Inc. is a self-managed REIT with a fully integrated operations team of more than 1,000 self-storage professionals focused on growing the SmartStop Self Storage brand. SmartStop, through its indirect subsidiary SmartStop REIT Advisors, LLC, also sponsors other self-storage programs, and through its Managed Platform offers third-party management services in the U.S. and Canada. As of September 29, 2026, SmartStop has an owned or managed portfolio of approximately 475 operating properties in 36 U.S. states, the District of Columbia, and Canada, comprising more than 29",
+   "reasons": [
+    "Reddit buzz: 6 mentions in 24h (+100% vs the prior day)",
+    "Relative strength rating 86 (beating 86% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 1.2% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.76,
+    "composite_rank": 104,
+    "rs_rating": 86.0,
+    "sleeper": 0.744,
+    "social": 0.943
+   },
+   "performance": {
+    "ret_1w": 0.015,
+    "ret_1m": 0.08,
+    "ret_3m": 0.274,
+    "ret_6m": 0.36
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 68.0,
+    "volume_vs_50d_avg": 0.85,
+    "up_down_volume_ratio": 1.32,
+    "pct_below_52w_high": 0.012,
+    "rs_line_at_high": true,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 41.06,
+    "pivot_20d_high": 40.83,
+    "above_pivot": true,
+    "sma20": 39.51,
+    "sma50": 36.17,
+    "high_52w": 41.56,
+    "support_10d_low": 38.19,
+    "invalidation": 38.35,
+    "avg_daily_range_pct": 0.026
+   },
+   "social": {
+    "reddit_mentions_24h": 6.0,
+    "reddit_mentions_prior_24h": 1.0,
+    "mention_change": 1.0,
+    "reddit_rank": 46.0
+   },
+   "next_earnings": "2027-02-24",
+   "news": [],
+   "risk_flags": [
+    "Heavy social hype: crowded trades can reverse hard",
+    "High short interest (18% of float): squeezes cut both ways"
+   ]
+  },
+  {
+   "ticker": "CLDT",
+   "ticker_spoken": "C-L-D-T",
+   "slot": "sleeper",
+   "weeks_on_list": 1,
+   "name": "Chatham Lodging Trust",
+   "sector": "Real Estate",
+   "industry": "REIT - Hotel & Motel",
+   "market_cap": 795766976,
+   "business_summary": "Chatham Lodging Trust is a self-advised, publicly traded real estate investment trust focused primarily on investing in upscale, extended-stay hotels and premium-branded, select-service hotels. The company owns 39 hotels totaling 5,610 rooms/suites in 18 states and the District of Columbia. Chatham Lodging Trust was established on 26th October 2009 and is incorporated in Maryland.",
+   "reasons": [
+    "Strong setup with low attention: lighter trading volume and little social chatter",
+    "Relative strength rating 95 (beating 95% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 2.2% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.827,
+    "composite_rank": 11,
+    "rs_rating": 95.0,
+    "sleeper": 0.909,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.028,
+    "ret_1m": 0.085,
+    "ret_3m": 0.255,
+    "ret_6m": 0.442
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 66.2,
+    "volume_vs_50d_avg": 1.36,
+    "up_down_volume_ratio": 1.98,
+    "pct_below_52w_high": 0.022,
+    "rs_line_at_high": true,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 16.25,
+    "pivot_20d_high": 16.61,
+    "above_pivot": false,
+    "sma20": 15.93,
+    "sma50": 14.82,
+    "high_52w": 16.61,
+    "support_10d_low": 15.25,
+    "invalidation": 14.96,
+    "avg_daily_range_pct": 0.032
+   },
+   "social": null,
+   "next_earnings": "2027-02-24",
+   "news": [
+    {
+     "title": "Chatham Lodging: 3 Key Takeaways for Long-Term Investors",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/02/chatham-lodging-3-key-takeaways-for-long-term-investors/",
+     "published": "2026-12-02T20:54:33Z",
+     "summary": "Labor costs held under 3% per occupied room helped Chatham convert hotel revenue gains into wider margins, a discipline that matters as much as demand."
+    },
+    {
+     "title": "Best Momentum Stock to Buy for December 2nd",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/best-momentum-stock-buy-december-112100136.html",
+     "published": "2026-12-02T11:21:00Z",
+     "summary": "CLDT and SLDE made it to the Zacks Rank #1 (Strong Buy) momentum stocks list on December 2, 2026."
+    },
+    {
+     "title": "Best Value Stocks to Buy for November 27th",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-november-071100014.html",
+     "published": "2026-11-27T07:11:00Z",
+     "summary": "APA, NEPH, and CLDT made it to the Zacks Rank #1 (Strong Buy) value stocks list on November 27, 2026."
+    }
+   ],
+   "risk_flags": [
+    "Small cap (about $796 million): moves fast both directions"
+   ]
+  }
+ ],
+ "disclaimer": "I'm not a financial advisor and this isn't financial advice. Always do your own DD before putting money into any stock."
+}

@@ -1,0 +1,84 @@
+{
+ "title": "Week of December 7th, 2026. $GEO $LIND $VRNS $SMA $CLDT",
+ "script_source": "template",
+ "words": 526,
+ "validation_issues": [
+  "too short: 526 words (target 900-1400)"
+ ],
+ "weights_source": "settings.yaml",
+ "picks": [
+  {
+   "ticker": "GEO",
+   "slot": "momentum",
+   "composite": 0.8854750307484439,
+   "composite_rank": 1,
+   "sleeper": 0.726431633952726,
+   "social_score": 0.6,
+   "reasons": [
+    "Trending on StockTwits",
+    "Relative strength rating 94 (beating 94% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 2.0% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "LIND",
+   "slot": "momentum",
+   "composite": 0.8698869891359374,
+   "composite_rank": 2,
+   "sleeper": null,
+   "social_score": 0.0,
+   "reasons": [
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 0.8% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "VRNS",
+   "slot": "momentum",
+   "composite": 0.8643360845104786,
+   "composite_rank": 3,
+   "sleeper": 0.7520351098911948,
+   "social_score": 0.0,
+   "reasons": [
+    "Relative strength rating 92 (beating 92% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 1.1% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "SMA",
+   "slot": "social",
+   "composite": 0.7601083840636276,
+   "composite_rank": 104,
+   "sleeper": 0.7435557650018687,
+   "social_score": 0.9425972501676727,
+   "reasons": [
+    "Reddit buzz: 6 mentions in 24h (+100% vs the prior day)",
+    "Relative strength rating 86 (beating 86% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 1.2% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "CLDT",
+   "slot": "sleeper",
+   "composite": 0.8266342635874865,
+   "composite_rank": 11,
+   "sleeper": 0.9089562681424143,
+   "social_score": 0.0,
+   "reasons": [
+    "Strong setup with low attention: lighter trading volume and little social chatter",
+    "Relative strength rating 95 (beating 95% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 2.2% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  }
+ ]
+}
