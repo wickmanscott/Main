@@ -54,3 +54,8 @@ episode_date,ticker,slot,ref_close,composite,composite_rank
 2026-12-07,VRNS,momentum,49.78,0.8643,3
 2026-12-07,CLDT,sleeper,16.25,0.8266,11
 2026-12-07,SMA,social,41.06,0.7601,104
+2026-12-14,TOP,momentum,17.56,0.8782,1
+2026-12-14,DDI,momentum,16.15,0.8741,2
+2026-12-14,MGNI,momentum,31.15,0.8645,3
+2026-12-14,SLN,sleeper,19.86,0.7997,23
+2026-12-14,COST,social,1048.88,0.6428,480

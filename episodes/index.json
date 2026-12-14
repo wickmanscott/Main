@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "Week of December 14th, 2026. $TOP $DDI $MGNI $COST $SLN",
+  "guid": "stock-watchlist-2026-12-14",
+  "pub_date": "Mon, 14 Dec 2026 09:48:29 +0000",
+  "summary": "5 stocks for your watchlist: TOP, DDI, MGNI, COST, SLN. Not financial advice.",
+  "notes_html": "<h1>Week of December 14th, 2026. $TOP $DDI $MGNI $COST $SLN</h1>\n<p>5 stocks to add to your watchlist every week. Brief and to the point.</p>\n<ul>\n<li><strong>$TOP</strong> (momentum): Relative strength rating 99 (beating 99% of the market). Watching 18.0 / invalidation 15.47.</li>\n<li><strong>$DDI</strong> (momentum): Relative strength rating 94 (beating 94% of the market). Watching 15.82 / invalidation 15.64.</li>\n<li><strong>$MGNI</strong> (momentum): Relative strength rating 97 (beating 97% of the market). Watching 31.46 / invalidation 28.32.</li>\n<li><strong>$COST</strong> (social): Reddit buzz: 5 mentions in 24h (+80% vs the prior day). Watching 1118.45 / invalidation 1015.61.</li>\n<li><strong>$SLN</strong> (sleeper): Strong setup with low attention: lighter trading volume and little social chatter. Watching 20.16 / invalidation 19.67.</li>\n</ul>\n<p><em>I&#x27;m not a financial advisor and this isn&#x27;t financial advice. Always do your own DD before putting money into any stock.</em></p>",
+  "tickers": [
+   "TOP",
+   "DDI",
+   "MGNI",
+   "COST",
+   "SLN"
+  ],
+  "script_source": "template",
+  "audio_url": null,
+  "audio_bytes": null,
+  "duration_sec": null
+ },
+ {
   "date": "2026-12-07",
   "title": "Week of December 7th, 2026. $GEO $LIND $VRNS $SMA $CLDT",
   "guid": "stock-watchlist-2026-12-07",

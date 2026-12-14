@@ -1,0 +1,477 @@
+{
+ "show": {
+  "title": "The (Stock) Watchlist",
+  "host": "Scott Wickman",
+  "handle": "@scottiewick",
+  "tagline": "5 stocks to add to your watchlist every week. Brief and to the point."
+ },
+ "data_as_of": "2026-12-11",
+ "week_of": "2026-12-14",
+ "title": "Week of December 14th, 2026. $TOP $DDI $MGNI $COST $SLN",
+ "market_pulse": {
+  "SPY": {
+   "close": 705.29,
+   "ret_1w": -0.0313,
+   "ret_1m": -0.0718,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "QQQ": {
+   "close": 640.57,
+   "ret_1w": -0.0211,
+   "ret_1m": -0.0721,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "IWM": {
+   "close": 263.25,
+   "ret_1w": -0.0455,
+   "ret_1m": -0.0701,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "breadth": {
+   "universe_size": 2845,
+   "pct_above_50d": 0.352,
+   "pct_stage2_uptrend": 0.325,
+   "pct_within_5pct_of_52w_high": 0.065
+  }
+ },
+ "last_week_scorecard": {
+  "episode_date": "2026-12-07",
+  "benchmark": "SPY",
+  "picks": [
+   {
+    "ticker": "GEO",
+    "slot": "momentum",
+    "ret": -0.0101,
+    "benchmark_ret": -0.0242,
+    "beat_benchmark": true
+   },
+   {
+    "ticker": "LIND",
+    "slot": "momentum",
+    "ret": -0.002,
+    "benchmark_ret": -0.0242,
+    "beat_benchmark": true
+   },
+   {
+    "ticker": "VRNS",
+    "slot": "momentum",
+    "ret": -0.0038,
+    "benchmark_ret": -0.0242,
+    "beat_benchmark": true
+   },
+   {
+    "ticker": "CLDT",
+    "slot": "sleeper",
+    "ret": -0.0427,
+    "benchmark_ret": -0.0242,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "SMA",
+    "slot": "social",
+    "ret": -0.0444,
+    "benchmark_ret": -0.0242,
+    "beat_benchmark": false
+   }
+  ],
+  "avg_ret": -0.0206,
+  "benchmark_ret": -0.0242,
+  "winners": 0,
+  "beat_benchmark": 3,
+  "best": "LIND",
+  "worst": "SMA"
+ },
+ "live_track_record": {
+  "episodes": 11,
+  "picks_scored": 47,
+  "hold_sessions": 5,
+  "hit_rate": 0.447,
+  "beat_benchmark_rate": 0.532,
+  "avg_ret": -0.0224,
+  "avg_excess": -0.0173
+ },
+ "model_backtest": {
+  "as_of": "2026-12-02",
+  "out_of_sample": true,
+  "periods": 156,
+  "hit_rate": 0.5,
+  "beat_benchmark_rate": 0.4666666666666667,
+  "avg_excess_vs_benchmark": 0.0012399456525833408
+ },
+ "picks": [
+  {
+   "ticker": "TOP",
+   "ticker_spoken": "T-O-P",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "TOP Financial Group Limited",
+   "sector": "Financial Services",
+   "industry": "Capital Markets",
+   "market_cap": 2172286208,
+   "business_summary": "TOP Financial Group Limited, through its subsidiaries, operates as an online brokerage company in Hong Kong. It is involved in the trading of equities, futures, and options products; and the provision of brokerage and value-added services, including trade order placement and execution, account management, and customer support services. The company also provides a range of futures products, such as index, forex, agricultural product, energy, and precious metal futures; and operates as an escrow agent in transactions relating to securities sales and transfers. In addition, it offers stock and op",
+   "reasons": [
+    "Relative strength rating 99 (beating 99% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 2.4% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.878,
+    "composite_rank": 1,
+    "rs_rating": 99.0,
+    "sleeper": 0.958,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.037,
+    "ret_1m": 0.202,
+    "ret_3m": 0.18,
+    "ret_6m": 2.054
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 59.1,
+    "volume_vs_50d_avg": 4.72,
+    "up_down_volume_ratio": 2.78,
+    "pct_below_52w_high": 0.024,
+    "rs_line_at_high": true,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 17.56,
+    "pivot_20d_high": 18.0,
+    "above_pivot": false,
+    "sma20": 17.14,
+    "sma50": 15.47,
+    "high_52w": 18.0,
+    "support_10d_low": 15.8,
+    "invalidation": 15.47,
+    "avg_daily_range_pct": 0.066
+   },
+   "social": null,
+   "next_earnings": null,
+   "news": [
+    {
+     "title": "Is TOP Financial Group (TOP) Overvalued On Book Value?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-financial-group-top-overvalued-121434717.html",
+     "published": "2026-12-12T12:14:34Z",
+     "summary": "TOP Financial Group has seen a sharp swing in sentiment, and the share price now raises a straightforward question for investors who care about balance sheet strength. After such a run, the issue is whether TOP Financial Group's current valuation lines up with what its book value can reasonably supp"
+    }
+   ],
+   "risk_flags": [
+    "Volatile: average daily range about 7%"
+   ]
+  },
+  {
+   "ticker": "DDI",
+   "ticker_spoken": "D-D-I",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "DoubleDown Interactive Co., Ltd.",
+   "sector": "Communication Services",
+   "industry": "Electronic Gaming & Multimedia",
+   "market_cap": 800288064,
+   "business_summary": "DoubleDown Interactive Co., Ltd. develops and publishes casual games and mobile applications in South Korea, the United States, the United Kingdom, Germany, and internationally. The company operates through Social Casino Games and iGaming segments. It engages in the development and publishing of digital gaming contents on various mobile and web platforms; hosting of DoubleDown Casino, DoubleDown Classic, and DoubleDown Fort Knox, as well as Duelz, VoodooDreams, NYSpins, and LosvegasBet on web platforms; and WHOW Games under the MyJackpot, Lounge777, and Merkur24 brands on web and mobile platfo",
+   "reasons": [
+    "Relative strength rating 94 (beating 94% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 0.2% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.874,
+    "composite_rank": 2,
+    "rs_rating": 94.0,
+    "sleeper": 0.939,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.032,
+    "ret_1m": 0.027,
+    "ret_3m": 0.282,
+    "ret_6m": 0.347
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 68.9,
+    "volume_vs_50d_avg": 1.43,
+    "up_down_volume_ratio": 1.66,
+    "pct_below_52w_high": 0.002,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 16.15,
+    "pivot_20d_high": 15.82,
+    "above_pivot": true,
+    "sma20": 15.61,
+    "sma50": 14.56,
+    "high_52w": 16.19,
+    "support_10d_low": 15.36,
+    "invalidation": 15.64,
+    "avg_daily_range_pct": 0.013
+   },
+   "social": null,
+   "next_earnings": "2027-02-10",
+   "news": [],
+   "risk_flags": [
+    "Small cap (about $800 million): moves fast both directions"
+   ]
+  },
+  {
+   "ticker": "MGNI",
+   "ticker_spoken": "M-G-N-I",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "Magnite, Inc.",
+   "sector": "Communication Services",
+   "industry": "Advertising Agencies",
+   "market_cap": 4471877632,
+   "business_summary": "Magnite, Inc., together with its subsidiaries, operates an independent omni-channel sell-side advertising platform in the United States and internationally. The company's platform offers applications and services for sellers of digital advertising inventory, or publishers that own and operate CTV channels, applications, websites, and other digital media properties to manage and monetize their inventory; and for buyers, including advertisers, agencies, agency trading desks, and demand side platforms to buy digital advertising inventory, as well as an independent marketplace that brings buyers a",
+   "reasons": [
+    "Relative strength rating 97 (beating 97% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 1.6% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.865,
+    "composite_rank": 3,
+    "rs_rating": 97.0,
+    "sleeper": 0.841,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.079,
+    "ret_1m": 0.066,
+    "ret_3m": 0.307,
+    "ret_6m": 0.917
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 70.3,
+    "volume_vs_50d_avg": 1.51,
+    "up_down_volume_ratio": 1.65,
+    "pct_below_52w_high": 0.016,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 31.15,
+    "pivot_20d_high": 31.46,
+    "above_pivot": false,
+    "sma20": 28.35,
+    "sma50": 26.07,
+    "high_52w": 31.65,
+    "support_10d_low": 26.84,
+    "invalidation": 28.32,
+    "avg_daily_range_pct": 0.036
+   },
+   "social": null,
+   "next_earnings": "2027-02-24",
+   "news": [
+    {
+     "title": "Magnite To Acquire Yospace, Expanding Its Connected TV Advertising Technology Capabilities",
+     "publisher": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/magnite-to-acquire-yospace-expanding-its-connected-tv-advertising-technology-capabilities/cN508lmR9HB",
+     "published": "2026-12-08T12:44:03Z",
+     "summary": "Magnite\u2019s President of Revenue & Market Strategy Sean Buckley said the acquisition will connect the advertising process from demand aggregation and ad selection to delivery within streaming content."
+    },
+    {
+     "title": "Claude Predicted Magnite (MGNI) Would Gain 37%. It Returned Twice That",
+     "publisher": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/claude-predicted-magnite-mgni-gain-222556303.html",
+     "published": "2026-12-07T22:25:56Z",
+     "summary": "We recently published Claude Stock Portfolio: 10 Stock Picks and Performance Six Months Later, and Magnite, Inc. (NASDAQ:MGNI) ranked 8th on that list. Asking a chatbot what to buy has stopped being a novelty. In a survey of United States retail investors published this year by Investing.com, 62% sa"
+    },
+    {
+     "title": "Magnite (MGNI) Rides The CTV Story On An Undervalued View",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/magnite-mgni-rides-ctv-story-151655150.html",
+     "published": "2026-12-05T15:16:55Z",
+     "summary": "Magnite (MGNI) has drawn fresh attention after recent trading left the ad-tech specialist with a market value of about US$4.0b and a last close of US$28.86 per share. The recent move to US$28.86 comes after a sharp run, with a 1 month share price return of 26.63% and a year to date share price gain "
+    },
+    {
+     "title": "Magnite (MGNI) Stock Looks Fairly Valued Following Its 241% Run",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/magnite-mgni-stock-looks-fairly-121003358.html",
+     "published": "2026-12-05T12:10:03Z",
+     "summary": "Magnite has seen its share price move sharply in recent years, which naturally puts a spotlight on whether the current market value lines up with the cash flows the business can generate. For anyone watching the stock today, the key issue is how that trading history stacks up against what a Discount"
+    },
+    {
+     "title": "Trade Desk Jumps 16% on Hopes of YouTube Access",
+     "publisher": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-16-hopes-150239312.html",
+     "published": "2026-12-04T15:02:39Z",
+     "summary": "YouTube generated $11.2 billion in ad revenue in the third quarter"
+    }
+   ],
+   "risk_flags": [
+    "General market risk: momentum names fall hardest when the market turns"
+   ]
+  },
+  {
+   "ticker": "COST",
+   "ticker_spoken": "C-O-S-T",
+   "slot": "social",
+   "weeks_on_list": 1,
+   "name": "Costco Wholesale Corporation",
+   "sector": "Consumer Defensive",
+   "industry": "Discount Stores",
+   "market_cap": 465493983232,
+   "business_summary": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furnitu",
+   "reasons": [
+    "Reddit buzz: 5 mentions in 24h (+80% vs the prior day)",
+    "Relative strength rating 76 (beating 76% of the market)",
+    "Trading 6.2% below its 52-week high",
+    "Passes 6/8 stage-2 uptrend checks"
+   ],
+   "scores": {
+    "composite": 0.643,
+    "composite_rank": 480,
+    "rs_rating": 76.0,
+    "sleeper": 0.506,
+    "social": 0.884
+   },
+   "performance": {
+    "ret_1w": -0.051,
+    "ret_1m": -0.009,
+    "ret_3m": 0.175,
+    "ret_6m": 0.101
+   },
+   "technicals": {
+    "trend_checks_passed": 6,
+    "rsi": 46.2,
+    "volume_vs_50d_avg": 0.87,
+    "up_down_volume_ratio": 1.31,
+    "pct_below_52w_high": 0.062,
+    "rs_line_at_high": false,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 1048.88,
+    "pivot_20d_high": 1118.45,
+    "above_pivot": false,
+    "sma20": 1080.62,
+    "sma50": 1015.61,
+    "high_52w": 1118.45,
+    "support_10d_low": 1048.02,
+    "invalidation": 1015.61,
+    "avg_daily_range_pct": 0.018
+   },
+   "social": {
+    "reddit_mentions_24h": 5.0,
+    "reddit_mentions_prior_24h": 1.0,
+    "mention_change": 0.8,
+    "reddit_rank": 38.0
+   },
+   "next_earnings": "2027-03-04",
+   "news": [
+    {
+     "title": "BofA names top picks in European hearing aids sector",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-top-picks-european-070108317.html",
+     "published": "2026-12-14T07:01:08Z",
+     "summary": "Investing.com -- Bank of America has ranked its top picks in the European hearing aids sector, with both stocks carrying a \"Buy\" rating."
+    },
+    {
+     "title": "Costco Stock Faces Reality Check After Worst Week Since May \u2013 Here\u2019s What Analysts See Ahead",
+     "publisher": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/costco-cost-stock-worst-week-since-may-goldman-morningstar-valuation/cN5v0HOR9CB",
+     "published": "2026-12-14T03:37:31Z",
+     "summary": "Costco posted strong sales, earnings, and membership growth in the first quarter of fiscal 2027, but shares fell 5% last week."
+    },
+    {
+     "title": "UBS stays bullish on Costco as tariff refunds cut members' prices",
+     "publisher": "TheStreet",
+     "url": "https://www.thestreet.com/markets/ubs-stays-bullish-on-costco-as-tariff-refunds-cut-members-prices",
+     "published": "2026-12-13T19:47:00Z",
+     "summary": "Costco is handing most of its tariff refunds back to shoppers. Wall Street is less sure the stock has room left to run."
+    },
+    {
+     "title": "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here\u2019s the Better Buy for 2027.",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/13/usd10-000-invested-in-costco-stock-5-years-ago-beat-amazon-here-s-the-better-buy-for-2027/",
+     "published": "2026-12-13T19:05:02Z",
+     "summary": "Both companies are good portfolio pieces, but you can't ignore the differences in valuation."
+    },
+    {
+     "title": "Costco is making a big change to the shopping experience",
+     "publisher": "TheStreet",
+     "url": "https://www.thestreet.com/retail/costco-change-to-shopping-experience-prescanning-checkout-new-warehouses",
+     "published": "2026-12-13T16:07:00Z",
+     "summary": "The warehouse club is testing several ways to address one of its biggest customer frustrations."
+    }
+   ],
+   "risk_flags": [
+    "Heavy social hype: crowded trades can reverse hard"
+   ]
+  },
+  {
+   "ticker": "SLN",
+   "ticker_spoken": "S-L-N",
+   "slot": "sleeper",
+   "weeks_on_list": 1,
+   "name": "Silence Therapeutics plc",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "market_cap": 1254185472,
+   "business_summary": "Silence Therapeutics plc, a biotechnology company, engages in the discovery and development of novel molecules incorporating short interfering ribonucleic acid (siRNA) to inhibit the expression of specific target genes in hematology, cardiovascular, and rare diseases. The company develops Divesiran (SLN124), which is in Phase 2 development for polycythemia vera, and SLN548 for complement-mediated renal diseases. It also develops Zerlasiran (SLN360) for cardiovascular disease associated with elevated lipoprotein(a); SLN312 for dyslipidemia; SLN365 for hypercholesterolemia; and SLN098 for obesit",
+   "reasons": [
+    "Strong setup with low attention: lighter trading volume and little social chatter",
+    "Relative strength rating 99 (beating 99% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 1.5% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.8,
+    "composite_rank": 23,
+    "rs_rating": 99.0,
+    "sleeper": 0.965,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": -0.005,
+    "ret_1m": 0.005,
+    "ret_3m": 0.521,
+    "ret_6m": 1.969
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 71.1,
+    "volume_vs_50d_avg": 0.33,
+    "up_down_volume_ratio": 4.87,
+    "pct_below_52w_high": 0.015,
+    "rs_line_at_high": true,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 19.86,
+    "pivot_20d_high": 20.16,
+    "above_pivot": false,
+    "sma20": 19.91,
+    "sma50": 17.57,
+    "high_52w": 20.16,
+    "support_10d_low": 19.86,
+    "invalidation": 19.67,
+    "avg_daily_range_pct": 0.004
+   },
+   "social": null,
+   "next_earnings": "2027-03-04",
+   "news": [
+    {
+     "title": "Merck KGaA agrees to buy International Biotechnology Trust\u2019s Silence",
+     "publisher": "Proactive",
+     "url": "https://www.proactiveinvestors.com/companies/news/1103401/merck-kgaa-agrees-to-buy-international-biotechnology-trust-s-silence-1103401.html",
+     "published": "2026-12-11T13:30:00Z",
+     "summary": "Silence Therapeutics PLC (NASDAQ:SLN, OTC:SLNCF), a clinical-stage biotech company in the International Biotechnology Trust Plc (LSE:IBT, OTC:IBITF) portfolio, has agreed to a $20-per-share cash takeover by Merck KGaA. Under the definitive agreement announced on October 19, Silence shareholders..."
+    }
+   ],
+   "risk_flags": [
+    "Small cap (about $1,254 million): moves fast both directions"
+   ]
+  }
+ ],
+ "disclaimer": "I'm not a financial advisor and this isn't financial advice. Always do your own DD before putting money into any stock."
+}
