@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Week of December 21st, 2026. $HNGE $BB $ORKA $ALL $TRNS",
+  "guid": "stock-watchlist-2026-12-21",
+  "pub_date": "Mon, 21 Dec 2026 00:46:57 +0000",
+  "summary": "5 stocks for your watchlist: HNGE, BB, ORKA, ALL, TRNS. Not financial advice.",
+  "notes_html": "<h1>Week of December 21st, 2026. $HNGE $BB $ORKA $ALL $TRNS</h1>\n<p>5 stocks to add to your watchlist every week. Brief and to the point.</p>\n<ul>\n<li><strong>$HNGE</strong> (momentum): Relative strength rating 98 (beating 98% of the market). Watching 128.81 / invalidation 118.35.</li>\n<li><strong>$BB</strong> (momentum): Reddit buzz: 4 mentions in 24h (+60% vs the prior day). Watching 11.81 / invalidation 10.83.</li>\n<li><strong>$ORKA</strong> (momentum): Relative strength rating 98 (beating 98% of the market). Watching 124.44 / invalidation 99.8.</li>\n<li><strong>$ALL</strong> (social): Reddit buzz: 6 mentions in 24h (+100% vs the prior day). Watching 276.9 / invalidation 257.06.</li>\n<li><strong>$TRNS</strong> (sleeper): Strong setup with low attention: lighter trading volume and little social chatter. Watching 113.23 / invalidation 97.59.</li>\n</ul>\n<p><em>I&#x27;m not a financial advisor and this isn&#x27;t financial advice. Always do your own DD before putting money into any stock.</em></p>",
+  "tickers": [
+   "HNGE",
+   "BB",
+   "ORKA",
+   "ALL",
+   "TRNS"
+  ],
+  "script_source": "template",
+  "audio_url": null,
+  "audio_bytes": null,
+  "duration_sec": null
+ },
+ {
   "date": "2026-12-14",
   "title": "Week of December 14th, 2026. $TOP $DDI $MGNI $COST $SLN",
   "guid": "stock-watchlist-2026-12-14",

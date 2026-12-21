@@ -1,0 +1,84 @@
+{
+ "title": "Week of December 21st, 2026. $HNGE $BB $ORKA $ALL $TRNS",
+ "script_source": "template",
+ "words": 524,
+ "validation_issues": [
+  "too short: 524 words (target 900-1400)"
+ ],
+ "weights_source": "settings.yaml",
+ "picks": [
+  {
+   "ticker": "HNGE",
+   "slot": "momentum",
+   "composite": 0.8657694404268617,
+   "composite_rank": 1,
+   "sleeper": 0.8594144738039824,
+   "social_score": 0.0,
+   "reasons": [
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 0.7% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "BB",
+   "slot": "momentum",
+   "composite": 0.8604122566216906,
+   "composite_rank": 2,
+   "sleeper": null,
+   "social_score": 0.9168884220354809,
+   "reasons": [
+    "Reddit buzz: 4 mentions in 24h (+60% vs the prior day)",
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 6.6% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "ORKA",
+   "slot": "momentum",
+   "composite": 0.8350629140975578,
+   "composite_rank": 3,
+   "sleeper": 0.6105536477232332,
+   "social_score": 0.0,
+   "reasons": [
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 3.9% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "ALL",
+   "slot": "social",
+   "composite": 0.673137847962975,
+   "composite_rank": 374,
+   "sleeper": 0.4800289294728339,
+   "social_score": 0.9487278244631185,
+   "reasons": [
+    "Reddit buzz: 6 mentions in 24h (+100% vs the prior day)",
+    "Relative strength rating 74 (beating 74% of the market)",
+    "Passes 7/8 stage-2 uptrend checks",
+    "Trading 8.5% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  },
+  {
+   "ticker": "TRNS",
+   "slot": "sleeper",
+   "composite": 0.7582649063660077,
+   "composite_rank": 94,
+   "sleeper": 0.8857183579568265,
+   "social_score": 0.0,
+   "reasons": [
+    "Strong setup with low attention: lighter trading volume and little social chatter",
+    "Relative strength rating 90 (beating 90% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 4.4% below its 52-week high"
+   ],
+   "weeks_on_list": 1
+  }
+ ]
+}

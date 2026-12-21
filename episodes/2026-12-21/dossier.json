@@ -1,0 +1,562 @@
+{
+ "show": {
+  "title": "The (Stock) Watchlist",
+  "host": "Scott Wickman",
+  "handle": "@scottiewick",
+  "tagline": "5 stocks to add to your watchlist every week. Brief and to the point."
+ },
+ "data_as_of": "2026-12-18",
+ "week_of": "2026-12-21",
+ "title": "Week of December 21st, 2026. $HNGE $BB $ORKA $ALL $TRNS",
+ "market_pulse": {
+  "SPY": {
+   "close": 727.39,
+   "ret_1w": 0.0347,
+   "ret_1m": -0.0006,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "QQQ": {
+   "close": 677.9,
+   "ret_1w": 0.0583,
+   "ret_1m": 0.0279,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "IWM": {
+   "close": 266.81,
+   "ret_1w": 0.0176,
+   "ret_1m": -0.0082,
+   "above_50d": false,
+   "above_200d": false
+  },
+  "breadth": {
+   "universe_size": 2891,
+   "pct_above_50d": 0.389,
+   "pct_stage2_uptrend": 0.328,
+   "pct_within_5pct_of_52w_high": 0.075
+  }
+ },
+ "last_week_scorecard": {
+  "episode_date": "2026-12-14",
+  "benchmark": "SPY",
+  "picks": [
+   {
+    "ticker": "TOP",
+    "slot": "momentum",
+    "ret": -0.2998,
+    "benchmark_ret": 0.0408,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "DDI",
+    "slot": "momentum",
+    "ret": -0.0068,
+    "benchmark_ret": 0.0408,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "MGNI",
+    "slot": "momentum",
+    "ret": 0.0756,
+    "benchmark_ret": 0.0408,
+    "beat_benchmark": true
+   },
+   {
+    "ticker": "SLN",
+    "slot": "sleeper",
+    "ret": 0.001,
+    "benchmark_ret": 0.0408,
+    "beat_benchmark": false
+   },
+   {
+    "ticker": "COST",
+    "slot": "social",
+    "ret": 0.0044,
+    "benchmark_ret": 0.0408,
+    "beat_benchmark": false
+   }
+  ],
+  "avg_ret": -0.0451,
+  "benchmark_ret": 0.0408,
+  "winners": 3,
+  "beat_benchmark": 1,
+  "best": "MGNI",
+  "worst": "TOP"
+ },
+ "live_track_record": {
+  "episodes": 12,
+  "picks_scored": 52,
+  "hold_sessions": 5,
+  "hit_rate": 0.404,
+  "beat_benchmark_rate": 0.538,
+  "avg_ret": -0.023,
+  "avg_excess": -0.015
+ },
+ "model_backtest": {
+  "as_of": "2026-12-02",
+  "out_of_sample": true,
+  "periods": 156,
+  "hit_rate": 0.5,
+  "beat_benchmark_rate": 0.4666666666666667,
+  "avg_excess_vs_benchmark": 0.0012399456525833408
+ },
+ "picks": [
+  {
+   "ticker": "HNGE",
+   "ticker_spoken": "H-N-G-E",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "Hinge Health, Inc.",
+   "sector": "Healthcare",
+   "industry": "Health Information Services",
+   "market_cap": 10658731008,
+   "business_summary": "Hinge Health, Inc. focuses on building a health system that scales and automates the delivery of care using technology. It designs its platform to address musculoskeletal system care (MSK), including acute injury, chronic pain, and post-surgical rehabilitation. The company also provides personalized and automated MSK care through AI-powered motion tracking technology and a proprietary electrical nerve stimulation wearable device. It primarily serves self-insured employers. The company was founded in 2012 and is headquartered in San Francisco, California.",
+   "reasons": [
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 0.7% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.866,
+    "composite_rank": 1,
+    "rs_rating": 98.0,
+    "sleeper": 0.859,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.14,
+    "ret_1m": 0.145,
+    "ret_3m": 0.389,
+    "ret_6m": 0.905
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 68.1,
+    "volume_vs_50d_avg": 1.1,
+    "up_down_volume_ratio": 1.58,
+    "pct_below_52w_high": 0.007,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 131.15,
+    "pivot_20d_high": 128.81,
+    "above_pivot": true,
+    "sma20": 116.53,
+    "sma50": 114.33,
+    "high_52w": 132.05,
+    "support_10d_low": 114.02,
+    "invalidation": 118.35,
+    "avg_daily_range_pct": 0.039
+   },
+   "social": null,
+   "next_earnings": "2027-02-09",
+   "news": [
+    {
+     "title": "Hinge Health (HNGE) Shares Just Moved, So What Is Driving Attention Now?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hinge-health-hnge-shares-just-020939827.html",
+     "published": "2026-12-19T02:09:39Z",
+     "summary": "Hinge Health (HNGE) has drawn fresh attention after its recent share price move, with the stock closing at US$131.15. Investors are weighing that action against the company\u2019s current fundamentals and valuation signals. Recent action has come on top of already strong momentum, with a 7 day share pric"
+    },
+    {
+     "title": "Hinge Health (HNGE) Stock Looks Overvalued Following Its 188% Run",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hinge-health-hnge-stock-looks-011626377.html",
+     "published": "2026-12-19T01:16:26Z",
+     "summary": "Hinge Health has been one of the stronger movers in digital health this year, and the sharp climb in its share price puts a simple question in front of investors who care about fundamentals. Do the company\u2019s earnings today support where the stock now trades, or has sentiment raced ahead of the under"
+    },
+    {
+     "title": "Hinge Health (HNGE) Leverages Computer Vision and AI to Scale Virtual Musculoskeletal Care",
+     "publisher": "Insider Monkey",
+     "url": "https://finance.yahoo.com/healthcare/articles/hinge-health-hnge-leverages-computer-153509752.html",
+     "published": "2026-12-17T15:35:09Z",
+     "summary": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for \u201cArgent Mid Cap Strategy\u201d. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midca"
+    },
+    {
+     "title": "Hinge Health Builds AI-Powered GI Care to Broaden Its Digital Platform",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/healthcare/articles/hinge-health-builds-ai-powered-160200370.html",
+     "published": "2026-12-15T16:02:00Z",
+     "summary": "HNGE is expanding beyond MSK care with an AI-powered GI program that could deepen client relationships and broaden its digital platform."
+    },
+    {
+     "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+     "publisher": "Investor's Business Daily",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+     "published": "2026-12-14T04:05:48Z",
+     "summary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom."
+    }
+   ],
+   "risk_flags": [
+    "General market risk: momentum names fall hardest when the market turns"
+   ]
+  },
+  {
+   "ticker": "BB",
+   "ticker_spoken": "B-B",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "BlackBerry Limited",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "market_cap": 7428760064,
+   "business_summary": "BlackBerry Limited provides intelligent software and services to enterprises and governments worldwide. The company operates through three segments: Secure Communications, QNX, and Licensing. The company offers BlackBerry Dynamics, a development platform and secure container for mobile applications; BlackBerry Workspaces a secure Enterprise File Sync and Share (EFSS) solution; BlackBerry Messenger (BBM) Enterprise, an enterprise-grade secure instant messaging solution for messaging, voice, and video; BlackBerry SecuSUITE, a multi-OS voice and text messaging solution; BlackBerry AtHoc, a secure",
+   "reasons": [
+    "Reddit buzz: 4 mentions in 24h (+60% vs the prior day)",
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 6.6% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.86,
+    "composite_rank": 2,
+    "rs_rating": 98.0,
+    "sleeper": null,
+    "social": 0.917
+   },
+   "performance": {
+    "ret_1w": 0.206,
+    "ret_1m": 0.486,
+    "ret_3m": 0.491,
+    "ret_6m": 0.447
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 74.6,
+    "volume_vs_50d_avg": 1.87,
+    "up_down_volume_ratio": 1.7,
+    "pct_below_52w_high": 0.066,
+    "rs_line_at_high": true,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 12.72,
+    "pivot_20d_high": 11.81,
+    "above_pivot": true,
+    "sma20": 10.24,
+    "sma50": 9.34,
+    "high_52w": 13.62,
+    "support_10d_low": 10.19,
+    "invalidation": 10.83,
+    "avg_daily_range_pct": 0.059
+   },
+   "social": {
+    "reddit_mentions_24h": 4.0,
+    "reddit_mentions_prior_24h": 1.0,
+    "mention_change": 0.6,
+    "reddit_rank": 42.0
+   },
+   "next_earnings": "2027-04-08",
+   "news": [
+    {
+     "title": "BlackBerry Stock Has Quadrupled Since March. Time to Take Profits?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/20/blackberry-stock-has-quadrupled-since-march-time-to-take-profits/",
+     "published": "2026-12-20T15:12:34Z",
+     "summary": "A blowout quarter, a raised forecast, and a software unit CEO John Giamatteo says is \"on fire\" sent BlackBerry soaring. Yet Wall Street's targets sit below the price, and past earnings beats have a habit of fizzling."
+    },
+    {
+     "title": "BlackBerry (TSX:BB) Stock Fair Value Rises After QNX Strength Lifts Analyst Targets",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-tsx-bb-stock-fair-061152852.html",
+     "published": "2026-12-20T06:11:52Z",
+     "summary": "BlackBerry\u2019s modeled fair value estimate has shifted from CA$12.55 to CA$14.35, which points to a higher price target in the latest research. Analysts linking this move to their narrative focus on strong QNX guidance and record QNX revenue, while also flagging weaker secure communications trends and"
+    },
+    {
+     "title": "3 Things to Know About BlackBerry's Q3",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/19/blackberry-3-key-takeaways-for-long-term-investors/",
+     "published": "2026-12-19T10:09:18Z",
+     "summary": "BlackBerry raised its full-year outlook again as QNX revenue hit a record, while Secure Communications' recurring revenue slipped from the prior quarter."
+    },
+    {
+     "title": "News of the day: Digital disruption, retail sales, BlackBerry shares, stock valuations, AI-produced TFSA strategy and more",
+     "publisher": "Financial Post",
+     "url": "https://financialpost.com/news/news-of-the-day-digital-disruption-retail-sales-blackberry-shares-stock-valuations-ai-produced-tfsa-strategy-and-more/",
+     "published": "2026-12-18T22:33:02Z",
+     "summary": "Catch up on the stories we're following today"
+    },
+    {
+     "title": "BlackBerry earnings analysis: questions answered and next catalysts",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-earnings-analysis-questions-answered-211450846.html",
+     "published": "2026-12-18T21:14:50Z",
+     "summary": "Investing.com -- BlackBerry Ltd (BB) is trading at $13.015 (+11.14%) as of Dec 18, 3:36 PM EST. That\u2019s a new 52-week high of $13.621. The stock first slipped after hours on Dec 17 on a soft Q4 guide. It then reversed and rallied. Over the past year it is up +199.77%, and year to date it is up +242.4"
+    }
+   ],
+   "risk_flags": [
+    "Extended: 24% above its 20-day average, pullbacks are common from here",
+    "Heavy social hype: crowded trades can reverse hard"
+   ]
+  },
+  {
+   "ticker": "ORKA",
+   "ticker_spoken": "O-R-K-A",
+   "slot": "momentum",
+   "weeks_on_list": 1,
+   "name": "Oruka Therapeutics, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "market_cap": 9387117568,
+   "business_summary": "Oruka Therapeutics, Inc., a clinical-stage biopharmaceutical company, focuses on developing novel monoclonal antibody therapeutics for psoriasis (PsO), and other inflammatory and immunology (I&I) indications. Its lead products include ORKA-001 that targets p19 subunit of interleukin-23, which is in phase 2a trial for the treatment of PsO; and ORKA-002 that targets interleukin-17A and interleukin-17F, which is in phase 2 trial for the treatment of PsO, psoriatic arthritis, and other conditions. The company also develops ORKA-003 for targeting an undisclosed pathway; and ORKA-021, a sequential c",
+   "reasons": [
+    "Relative strength rating 98 (beating 98% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 3.9% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.835,
+    "composite_rank": 3,
+    "rs_rating": 98.0,
+    "sleeper": 0.611,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.271,
+    "ret_1m": 0.249,
+    "ret_3m": 0.281,
+    "ret_6m": 0.401
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 64.0,
+    "volume_vs_50d_avg": 2.8,
+    "up_down_volume_ratio": 1.69,
+    "pct_below_52w_high": 0.039,
+    "rs_line_at_high": false,
+    "recent_breakout": true
+   },
+   "levels": {
+    "price": 119.61,
+    "pivot_20d_high": 124.44,
+    "above_pivot": false,
+    "sma20": 104.77,
+    "sma50": 96.89,
+    "high_52w": 124.44,
+    "support_10d_low": 93.06,
+    "invalidation": 99.8,
+    "avg_daily_range_pct": 0.066
+   },
+   "social": null,
+   "next_earnings": "2027-03-11",
+   "news": [
+    {
+     "title": "Oruka Therapeutics (ORKA) Soars to New High After This Multi-Million-Dollar Move",
+     "publisher": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/oruka-therapeutics-orka-soars-high-043131659.html",
+     "published": "2026-12-17T04:31:31Z",
+     "summary": "Oruka Therapeutics (NASDAQ:ORKA) is one of the 10 Stocks Racking Up Double-Digit Gains. Oruka Therapeutics climbed to a new 52-week high on Wednesday, as investors shrugged off the dilution potential of a plan to raise as much as $920 million in fresh funds from a share sale. In intraday trading, th"
+    },
+    {
+     "title": "Oruka Therapeutics Soars 15% as \u201cUpsized\u201d $800 Million Offering Prices at $100",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/oruka-therapeutics-soars-15-as-upsized-800-million-offering-prices-at-100?ref=yahoofinance&tlnk=yf-261216-6hv7r5wf",
+     "published": "2026-12-16T16:22:29Z",
+     "summary": "Key TakeawaysOruka Therapeutics rose 15% after pricing an upsized $800 million stock offering at $100 a share, up from the $500 million it proposed Monday. Buyers took 60% more stock than first offered and bid shares above the deal price, a strong vote for its once-a-year psoriasis data."
+    },
+    {
+     "title": "Oruka Stock Rallies 16% on Positive Psoriasis Data as Phase III Nears",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/healthcare/articles/oruka-stock-rallies-16-positive-133800762.html",
+     "published": "2026-12-15T13:38:00Z",
+     "summary": "ORKA shares jump 16.3% on psoriasis data showing durable skin clearance with ORKA-001, strengthening hopes for annual dosing and an earlier phase III start."
+    },
+    {
+     "title": "AbbVie\u2019s Skyrizi Is Dosed Quarterly. Oruka\u2019s Once-a-Year Data Is \u201cA New Treatment Paradigm\u201d",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/abbvies-skyrizi-is-dosed-quarterly-orukas-once-a-year-data-is-a-new-treatment-paradigm?ref=yahoofinance&tlnk=yf-261215-mxg3w759",
+     "published": "2026-12-15T12:26:41Z",
+     "summary": "Key TakeawaysOruka Therapeutics shares jumped 16% after 89% of patients fully clear on ORKA-001 at Week 28 stayed clear through Week 52 with no further doses. AbbVie\u2019s Skyrizi, dosed every quarter in psoriasis, brought in about a third of AbbVie\u2019s third-quarter revenue."
+    },
+    {
+     "title": "Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/once-yearly-dosing-data-might-231930291.html",
+     "published": "2026-12-14T23:19:30Z",
+     "summary": "Oruka Therapeutics reported past Week 52 Phase 2a EVERLAST-A data for ORKA-001 in moderate-to-severe plaque psoriasis, showing high rates of sustained skin clearance and a safety profile consistent with the IL-23p19 class. The company also outlined plans to begin Phase 3 trials in the first quarter "
+    }
+   ],
+   "risk_flags": [
+    "Volatile: average daily range about 7%"
+   ]
+  },
+  {
+   "ticker": "ALL",
+   "ticker_spoken": "A-L-L",
+   "slot": "social",
+   "weeks_on_list": 1,
+   "name": "The Allstate Corporation",
+   "sector": "Financial Services",
+   "industry": "Insurance - Property & Casualty",
+   "market_cap": 63406456832,
+   "business_summary": "The Allstate Corporation, together with its subsidiaries, provides property and casualty, and other insurance products in the United States and Canada. It operates in four segments: Allstate Protection; Run-off Property-Liability; Protection Services; and Corporate and Other. The company offers private passenger auto, homeowners, other personal lines and commercial insurance through exclusive agents, independent agents, contact centers and online under the Allstate, National General, Direct Auto and Answer Financial brands. It also provides consumer product protection plans, device and mobile ",
+   "reasons": [
+    "Reddit buzz: 6 mentions in 24h (+100% vs the prior day)",
+    "Relative strength rating 74 (beating 74% of the market)",
+    "Passes 7/8 stage-2 uptrend checks",
+    "Trading 8.5% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.673,
+    "composite_rank": 374,
+    "rs_rating": 74.0,
+    "sleeper": 0.48,
+    "social": 0.949
+   },
+   "performance": {
+    "ret_1w": 0.021,
+    "ret_1m": -0.035,
+    "ret_3m": 0.059,
+    "ret_6m": 0.161
+   },
+   "technicals": {
+    "trend_checks_passed": 7,
+    "rsi": 47.8,
+    "volume_vs_50d_avg": 1.5,
+    "up_down_volume_ratio": 1.19,
+    "pct_below_52w_high": 0.085,
+    "rs_line_at_high": false,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 256.24,
+    "pivot_20d_high": 276.9,
+    "above_pivot": false,
+    "sma20": 261.3,
+    "sma50": 257.06,
+    "high_52w": 280.0,
+    "support_10d_low": 243.8,
+    "invalidation": 257.06,
+    "avg_daily_range_pct": 0.026
+   },
+   "social": {
+    "reddit_mentions_24h": 6.0,
+    "reddit_mentions_prior_24h": 1.0,
+    "mention_change": 1.0,
+    "reddit_rank": 27.0
+   },
+   "next_earnings": "2027-02-03",
+   "news": [
+    {
+     "title": "Retirees Who Own Allstate Have Watched the Dividend Triple in 10 Years. Now It\u2019s Buying Back $5 Billion of Stock",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/19/retirees-who-own-allstate-have-watched-the-dividend-triple-in-10-years-now-its-buying-back-5-billion-of-stock/",
+     "published": "2026-12-19T17:07:54Z",
+     "summary": "Allstate's payout has multiplied over the past decade, yet the cash it sends retirees each quarter is still small. A look at what the buyback really does for holders, and the one threat that could stall both."
+    },
+    {
+     "title": "Allstate (ALL) Hit By AI Driven Cyberattacks That Disrupted Customer Services",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/allstate-hit-ai-driven-cyberattacks-211539712.html",
+     "published": "2026-12-18T21:15:39Z",
+     "summary": "Allstate (NYSE:ALL) reported a series of AI-driven cyberattacks that disrupted operations and customer services in recent days. The insurer temporarily suspended some online account access and claims tools as cybersecurity teams worked to contain the incident. Management issued rapid customer update"
+    },
+    {
+     "title": "Allstate (ALL) Stock Looks Cheap After Its New $5B Buyback",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-stock-looks-cheap-5b-200600858.html",
+     "published": "2026-12-18T20:06:00Z",
+     "summary": "Allstate has delivered a powerful long term share price rise, yet the recent pullback puts fresh focus on a simple question. Is the current US$251.97 price tag adequately backed by the earnings that the insurer is generating today and is expected to produce ahead. Over the past 5 years, Allstate sha"
+    },
+    {
+     "title": "Allstate (ALL) Shares Moved, What Is Drawing Attention Today?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-shares-moved-drawing-attention-180823637.html",
+     "published": "2026-12-18T18:08:23Z",
+     "summary": "Allstate (ALL) has put a new US$5b share repurchase authorization on the table, running through the end of 2028, following completion of its existing US$4b buyback plan. The new buyback comes after a choppy few weeks for Allstate, with a 1-day share price return of 2.9% partly offsetting a 7-day dec"
+    },
+    {
+     "title": "Allstate Stock Trades at 5.7 Times Earnings and Got a $5 Billion Buyback",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/18/allstate-stock-trades-at-5-7-times-earnings-and-got-a-5-billion-buyback/",
+     "published": "2026-12-18T15:42:33Z",
+     "summary": "Allstate just promised to buy back a huge chunk of its own stock, yet a newly disclosed cyber incident and a quirk in its profit numbers raise doubts. Is the bargain price real, or is something hiding in the earnings?"
+    }
+   ],
+   "risk_flags": [
+    "Heavy social hype: crowded trades can reverse hard"
+   ]
+  },
+  {
+   "ticker": "TRNS",
+   "ticker_spoken": "T-R-N-S",
+   "slot": "sleeper",
+   "weeks_on_list": 1,
+   "name": "Transcat, Inc.",
+   "sector": "Industrials",
+   "industry": "Specialty Business Services",
+   "market_cap": 1017698368,
+   "business_summary": "Transcat, Inc. provides calibration and laboratory instrument services in the United States, Canada, and internationally. The company operates through two segments: Service and Distribution. The Service segment offers calibration, repair, inspection, analytical qualification, preventative maintenance, consulting, and other related services. This segment also provides CalTrak, a proprietary document and asset management system that is used to manage the workflow of its calibration service centers and customers' assets; and Compliance, Control, and Cost, an online customer portal that provides i",
+   "reasons": [
+    "Strong setup with low attention: lighter trading volume and little social chatter",
+    "Relative strength rating 90 (beating 90% of the market)",
+    "Passes 8/8 stage-2 uptrend checks",
+    "Trading 4.4% below its 52-week high"
+   ],
+   "scores": {
+    "composite": 0.758,
+    "composite_rank": 94,
+    "rs_rating": 90.0,
+    "sleeper": 0.886,
+    "social": 0.0
+   },
+   "performance": {
+    "ret_1w": 0.017,
+    "ret_1m": 0.081,
+    "ret_3m": 0.227,
+    "ret_6m": 0.167
+   },
+   "technicals": {
+    "trend_checks_passed": 8,
+    "rsi": 57.5,
+    "volume_vs_50d_avg": 0.7,
+    "up_down_volume_ratio": 1.92,
+    "pct_below_52w_high": 0.044,
+    "rs_line_at_high": true,
+    "recent_breakout": false
+   },
+   "levels": {
+    "price": 108.21,
+    "pivot_20d_high": 113.23,
+    "above_pivot": false,
+    "sma20": 104.22,
+    "sma50": 97.11,
+    "high_52w": 113.23,
+    "support_10d_low": 99.31,
+    "invalidation": 97.59,
+    "avg_daily_range_pct": 0.039
+   },
+   "social": null,
+   "next_earnings": "2027-02-02",
+   "news": [
+    {
+     "title": "Transcat: 3 Key Takeaways for Long-Term Investors",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/19/transcat-3-key-takeaways-for-long-term-investors/",
+     "published": "2026-12-19T16:24:01Z",
+     "summary": "Transcat's margin gains come from Lean operations and pricing, not just volume, and its acquisitions target regulated markets where switching is costly for clients."
+    },
+    {
+     "title": "Transcat (TRNS) Stock Trades At A Premium As Its 89% Run Continues",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/transcat-trns-stock-trades-premium-001606216.html",
+     "published": "2026-12-19T00:16:06Z",
+     "summary": "Transcat has already given shareholders a powerful run in 2026, which naturally raises a simple question for anyone looking at the ticker today. Is the current share price making sense when you line it up against the sales the business is producing? The stock is up 89.3% year to date, which puts a l"
+    },
+    {
+     "title": "Transcat (TRNS) Dropped, So Why Is Attention Building Now?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/transcat-trns-dropped-why-attention-111159535.html",
+     "published": "2026-12-11T11:11:59Z",
+     "summary": "Transcat (TRNS) heads into its Oppenheimer Winter Industrial Summit presentation on December 8 with investor attention already elevated by recent earnings momentum and improved profit estimates that have supported stronger sentiment around the stock. Recent trading tells a mixed story. The share pri"
+    }
+   ],
+   "risk_flags": [
+    "Small cap (about $1,018 million): moves fast both directions"
+   ]
+  }
+ ],
+ "disclaimer": "I'm not a financial advisor and this isn't financial advice. Always do your own DD before putting money into any stock."
+}
